@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path=".gitignore" />
+    <File Path=".github/workflows/cd.yml" />
+    <File Path=".github/workflows/ci.yml" />
+    <File Path="Directory.Build.props" />
+    <File Path="global.json" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/RESTCountries.NET/RESTCountries.NET.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/RESTCountries.NET.Benchmark/RESTCountries.NET.Benchmark.csproj" />
+    <Project Path="tests/RESTCountries.NET.Tests/RESTCountries.NET.Tests.csproj" />
+  </Folder>
+</Solution>
