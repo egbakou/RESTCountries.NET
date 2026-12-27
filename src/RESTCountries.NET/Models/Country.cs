@@ -45,7 +45,8 @@ public class Country
     public string Cioc { get; set; }
 
     /// <summary>
-    /// Gets or sets is the country independent?.
+    /// Gets or sets the ISO 3166-1 independence status, as given by the data source;
+    /// <see langword="null"/> when the source gives none.
     /// </summary>
     [JsonPropertyName("independent")]
     public bool? Independent { get; set; }
@@ -110,31 +111,34 @@ public class Country
     public Dictionary<string, string>? Languages { get; set; }
 
     /// <summary>
-    /// Gets or sets translations of the country name in other languages:
-    /// <list type="string">
-    ///     <item>arb: Arabic </item>
-    ///     <item>bre: Breton </item>
-    ///     <item>ces: Czech </item>
-    ///     <item>cym: Welsh </item>
-    ///     <item>deu: German </item>
-    ///     <item>est: Estonian </item>
-    ///     <item>fin: Finnish </item>
-    ///     <item>fra: French </item>
-    ///     <item>hrv: Croatian </item>
-    ///     <item>hun: Hungarian </item>
-    ///     <item>ita: Italian </item>
-    ///     <item>jpn: Japanese </item>
-    ///     <item>kor: Korean </item>
-    ///     <item>nld: Dutch </item>
-    ///     <item>per: Persian </item>
-    ///     <item>pol: Polish </item>
-    ///     <item>rus: Russian </item>
-    ///     <item>slk: Slovak </item>
-    ///     <item>spa: Spanish </item>
-    ///     <item>swe: Swedish </item>
-    ///     <item>tur: Turkish </item>
-    ///     <item>urd: Urdu </item>
-    ///     <item>zho: Chinese </item>
+    /// Gets or sets translations of the country name, keyed by language code (see <see cref="TranslationLanguage"/>):
+    /// <list type="bullet">
+    ///     <item>ara: Arabic</item>
+    ///     <item>bre: Breton</item>
+    ///     <item>ces: Czech</item>
+    ///     <item>cym: Welsh</item>
+    ///     <item>deu: German</item>
+    ///     <item>est: Estonian</item>
+    ///     <item>fin: Finnish</item>
+    ///     <item>fra: French</item>
+    ///     <item>hrv: Croatian</item>
+    ///     <item>hun: Hungarian</item>
+    ///     <item>ind: Indonesian</item>
+    ///     <item>ita: Italian</item>
+    ///     <item>jpn: Japanese</item>
+    ///     <item>kor: Korean</item>
+    ///     <item>nld: Dutch</item>
+    ///     <item>per: Persian</item>
+    ///     <item>pol: Polish</item>
+    ///     <item>por: Portuguese</item>
+    ///     <item>rus: Russian</item>
+    ///     <item>slk: Slovak</item>
+    ///     <item>spa: Spanish</item>
+    ///     <item>srp: Serbian</item>
+    ///     <item>swe: Swedish</item>
+    ///     <item>tur: Turkish</item>
+    ///     <item>urd: Urdu</item>
+    ///     <item>zho: Chinese</item>
     /// </list>
     /// </summary>
     [JsonPropertyName("translations")]

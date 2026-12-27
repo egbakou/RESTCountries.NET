@@ -127,4 +127,68 @@ public class RestCountriesServiceTests
         result = [.. RestCountriesService.GetAllCountriesNames("unknow language")];
         result.ShouldBeEmpty();
     }
+
+    [Theory]
+    [InlineData(TranslationLanguage.Arabic)]
+    [InlineData(TranslationLanguage.Breton)]
+    [InlineData(TranslationLanguage.Czech)]
+    [InlineData(TranslationLanguage.Welsh)]
+    [InlineData(TranslationLanguage.German)]
+    [InlineData(TranslationLanguage.Estonian)]
+    [InlineData(TranslationLanguage.Finnish)]
+    [InlineData(TranslationLanguage.French)]
+    [InlineData(TranslationLanguage.Croatian)]
+    [InlineData(TranslationLanguage.Hungarian)]
+    [InlineData(TranslationLanguage.Indonesian)]
+    [InlineData(TranslationLanguage.Italian)]
+    [InlineData(TranslationLanguage.Japanese)]
+    [InlineData(TranslationLanguage.Korean)]
+    [InlineData(TranslationLanguage.Dutch)]
+    [InlineData(TranslationLanguage.Persian)]
+    [InlineData(TranslationLanguage.Polish)]
+    [InlineData(TranslationLanguage.Portuguese)]
+    [InlineData(TranslationLanguage.Russian)]
+    [InlineData(TranslationLanguage.Slovak)]
+    [InlineData(TranslationLanguage.Spanish)]
+    [InlineData(TranslationLanguage.Serbian)]
+    [InlineData(TranslationLanguage.Swedish)]
+    [InlineData(TranslationLanguage.Turkish)]
+    [InlineData(TranslationLanguage.Urdu)]
+    [InlineData(TranslationLanguage.Chinese)]
+    public void GetAllCountriesNames_Should_Return_Names_For_Every_Translation_Language(string language)
+    {
+        RestCountriesService.GetAllCountriesNames(language).ShouldNotBeEmpty();
+    }
+
+    [Fact]
+    public void TranslationLanguage_Should_Have_A_Constant_For_Every_Language_In_The_Data()
+    {
+        string[] constants =
+        [
+            .. typeof(TranslationLanguage)
+                .GetFields()
+                .Select(field => field.GetValue(null))
+                .OfType<string>(),
+        ];
+
+        string[] languages =
+        [
+            .. RestCountriesService
+                .GetAllCountries()
+                .SelectMany(country => country.Translations.Keys)
+                .Distinct(),
+        ];
+
+        languages.ShouldAllBe(language => constants.Contains(language));
+    }
+
+    [Fact]
+    public void GetCountryByCode_Should_Expose_Flags_And_Postal_Code()
+    {
+        var france = RestCountriesService.GetCountryByCode("FR");
+
+        france.ShouldNotBeNull();
+        france.Flag.Png.ShouldBe("https://flagcdn.com/w320/fr.png");
+        france.PostalCode.ShouldNotBeNull().Format.ShouldBe("#####");
+    }
 }
