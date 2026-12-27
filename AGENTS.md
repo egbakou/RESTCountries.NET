@@ -8,7 +8,7 @@ A generator in `tools/` rebuilds that file from maintained open sources.
 
 | Path | What it is |
 | --- | --- |
-| `src/RESTCountries.NET` | The library. Targets **netstandard2.1**. Published to NuGet. |
+| `src/RESTCountries.NET` | The library. Targets **netstandard2.1** and **net10.0**. Published to NuGet. |
 | `src/RESTCountries.NET/Data/data.json` | Embedded dataset. **Generated: never edit by hand.** |
 | `tools/RESTCountries.NET.DataGenerator` | .NET 11 console app that regenerates `data.json`. |
 | `tools/RESTCountries.NET.DataGenerator/curated.json` | Hand-maintained facts no source provides. |
@@ -72,6 +72,8 @@ Rules:
 
 - Keep **netstandard2.1** and the v3 public API. Model changes must be additive (new properties are
   fine; renames and removals are breaking).
+- The **net10.0** target has the same public API and is marked AOT compatible (`IsAotCompatible`), so the build
+  fails on code that would break in trimmed or Native AOT apps.
 - Property JSON names match `data.json` through `[JsonPropertyName]`.
 - The generator serializes the library's own `Country` model, so the output always matches it.
 - `RestCountriesService` holds only the public API. Internal helpers live in `Data/`: `CountryData` loads
