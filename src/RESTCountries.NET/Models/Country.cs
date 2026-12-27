@@ -52,7 +52,7 @@ public class Country
     public bool? Independent { get; set; }
 
     /// <summary>
-    /// Gets or sets status of the country. check out the https://restcountries.com/ for more info.
+    /// Gets or sets the ISO 3166-1 status of the country (eg. "officially-assigned", "user-assigned").
     /// </summary>
     [JsonPropertyName("status")]
     public string? Status { get; set; }
@@ -186,12 +186,6 @@ public class Country
     [JsonPropertyName("maps")]
     public Maps Maps { get; set; }
 
-    // [JsonPropertyName("population")]
-    // public int Population { get; set; }
-
-    // [JsonPropertyName("gini")]
-    // public Gini Gini { get; set; }
-
     /// <summary>
     /// Gets or sets fIFA code.
     /// </summary>
@@ -205,15 +199,15 @@ public class Country
     public Car? Car { get; set; }
 
     /// <summary>
-    /// Gets or sets list of timezones.
+    /// Gets or sets the standard UTC offsets of the country's time zones (eg. "UTC+01:00"), from the IANA tz database.
+    /// Overseas territories with their own ISO code (eg. French Polynesia) are listed on their own entry.
     /// </summary>
     [JsonPropertyName("timezones")]
     public string[] Timezones { get; set; }
 
     /// <summary>
-    /// Gets or sets continent of the country. Only one continent is possible.
-    /// The data source taken from https://restcountries.com/ return a list of
-    /// one continent. That's why it's an array.
+    /// Gets or sets the continents of the country. Usually one; transcontinental countries have several
+    /// (eg. Russia and Turkey: Europe and Asia).
     /// </summary>
     [JsonPropertyName("continents")]
     public string[] Continents { get; set; }
@@ -224,11 +218,8 @@ public class Country
     [JsonPropertyName("flags")]
     public Flag Flag { get; set; }
 
-    // [JsonPropertyName("coatOfArms")]
-    // public CoatOfArms CoatOfArms { get; set; }
-
     /// <summary>
-    /// Gets or sets the week start by which day ? (eg. Sunday, Monday, ...)
+    /// Gets or sets the first day of the week in calendars (eg. "monday", "sunday"), from Unicode CLDR.
     /// </summary>
     [JsonPropertyName("startOfWeek")]
     public string StartOfWeek { get; set; }
