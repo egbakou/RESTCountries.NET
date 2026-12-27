@@ -310,7 +310,11 @@ Errors in hand-maintained fields can be fixed directly in `curated.json` with a 
 ## License
 
 The code is licensed under the MIT License (MIT), see [License file](https://github.com/egbakou/RESTCountries.NET/blob/main/LICENSE).
-The embedded data is licensed by its sources, see [Data sources](#data-sources).
+
+The embedded country data is available under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/).
+If you show it publicly, add a credit such as: "Contains information from
+[mledoze/countries](https://github.com/mledoze/countries), available under the ODbL."
+See [Data sources](#data-sources) for the other sources.
 
 ## Contribution
 

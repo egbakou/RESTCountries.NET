@@ -15,7 +15,7 @@
 		<PackageReleaseNotes>See: https://github.com/egbakou/RESTCountries.NET </PackageReleaseNotes>
 		<PackageTags>Countries, World, Continents, Phone-number, Cities, Capital</PackageTags>
 		<Copyright>Copyright 2019</Copyright>
-		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<PackageLicenseExpression>MIT AND ODbL-1.0</PackageLicenseExpression>
 		<NeutralLanguage>en</NeutralLanguage>
 		<Nullable>enable</Nullable>
 		<NoWarn>$(NoWarn);nullable</NoWarn>
