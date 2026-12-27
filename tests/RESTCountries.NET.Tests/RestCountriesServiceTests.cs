@@ -1,3 +1,6 @@
+using System;
+using System.Collections.Generic;
+using System.Globalization;
 using System.Linq;
 
 using RESTCountries.NET.Models;
@@ -63,6 +66,24 @@ public class RestCountriesServiceTests
 
         result = RestCountriesService.GetCountryByCode("yy");
         result.ShouldBeNull();
+    }
+
+    [Theory]
+    [InlineData("₨")]
+    [InlineData("")]
+    public void GetCountryByCode_Should_Return_Null_For_Look_Alike_Or_Empty_Codes(string code)
+    {
+        RestCountriesService.GetCountryByCode(code).ShouldBeNull();
+    }
+
+    [Fact]
+    public void GetAllCountries_Should_Return_A_Read_Only_Collection()
+    {
+        RestCountriesService
+            .GetAllCountries()
+            .ShouldBeAssignableTo<ICollection<Country>>()
+            .IsReadOnly
+            .ShouldBeTrue();
     }
 
     [Fact]
@@ -158,6 +179,28 @@ public class RestCountriesServiceTests
     public void GetAllCountriesNames_Should_Return_Names_For_Every_Translation_Language(string language)
     {
         RestCountriesService.GetAllCountriesNames(language).ShouldNotBeEmpty();
+    }
+
+    [Fact]
+    public void GetAllCountriesNames_Should_Follow_The_Sort_Order_Of_Cultures_Sharing_A_Name()
+    {
+        var originalCulture = CultureInfo.CurrentCulture;
+        try
+        {
+            foreach (var cultureName in new[] { "zh-CN", "zh-CN_stroke" })
+            {
+                var culture = new CultureInfo(cultureName);
+                CultureInfo.CurrentCulture = culture;
+
+                string[] names = [.. RestCountriesService.GetAllCountriesNames(TranslationLanguage.Chinese)];
+
+                names.ShouldBe(names.OrderBy(name => name, StringComparer.Create(culture, ignoreCase: false)));
+            }
+        }
+        finally
+        {
+            CultureInfo.CurrentCulture = originalCulture;
+        }
     }
 
     [Fact]
