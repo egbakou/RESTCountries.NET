@@ -1,0 +1,5 @@
+[*.cs]
+# BenchmarkDotNet derives from benchmark classes, so they cannot be static; benchmarks stay instance methods.
+dotnet_diagnostic.CA1822.severity = none
+resharper_member_can_be_made_static_global_highlighting = none
+resharper_member_can_be_made_static_local_highlighting = none

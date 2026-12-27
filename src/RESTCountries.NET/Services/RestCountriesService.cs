@@ -1,10 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.IO;
 using System.Linq;
-using System.Reflection;
-using System.Text.Json;
 
+using RESTCountries.NET.Data;
+using RESTCountries.NET.Extensions;
 using RESTCountries.NET.Models;
 
 namespace RESTCountries.NET.Services;
@@ -15,24 +14,14 @@ namespace RESTCountries.NET.Services;
 /// </summary>
 public static class RestCountriesService
 {
-    private const string DataSourcePath = "RESTCountries.NET.Services.data.json";
-    private static readonly IEnumerable<Country> Data;
-
-    static RestCountriesService()
-    {
-        var assembly = Assembly.GetExecutingAssembly();
-        using var stream = assembly.GetManifestResourceStream(DataSourcePath);
-        Data = stream is not null
-            ? JsonSerializer.Deserialize<IEnumerable<Country>>(new StreamReader(stream).ReadToEnd())
-            : throw new Exception("Unable to load data source.");
-    }
+    internal const StringComparison SearchComparison = StringComparison.InvariantCultureIgnoreCase;
 
     /// <summary>
     /// Get all countries.
     /// </summary>
     /// <returns>All countries.</returns>
     public static IEnumerable<Country> GetAllCountries()
-        => Data.OrderBy(c => c.Name.Common);
+        => SortedCountryCache.GetCountries();
 
     /// <summary>
     /// Search by country name. It can be the native name or partial name.
@@ -41,9 +30,8 @@ public static class RestCountriesService
     /// <param name="name">Native name or partial name.</param>
     /// <returns>A list of countries or a List of one element.</returns>
     public static IEnumerable<Country> GetCountriesByNameContains(string name)
-        => Data
-            .Where(c => c.Name.Common.Contains(name, StringComparison.InvariantCultureIgnoreCase))
-            .OrderBy(c => c.Name.Common);
+        => SortedCountryCache.GetCountries()
+            .Where(country => country.Name.Common.Contains(name, SearchComparison));
 
     /// <summary>
     /// Search by country full name.
@@ -51,14 +39,9 @@ public static class RestCountriesService
     /// <param name="fullName">Full name of the country.</param>
     /// <returns>The country which full name is provided.</returns>
     public static Country? GetCountryByFullName(string fullName)
-    {
-        return Data.FirstOrDefault(c =>
-            c.Name.Official.Equals(fullName, StringComparison.InvariantCultureIgnoreCase) ||
-            c.Name.Common.Equals(fullName, StringComparison.InvariantCultureIgnoreCase) ||
-            c.Name.NativeName?.Any(n =>
-                n.Value.Common.Equals(fullName, StringComparison.InvariantCultureIgnoreCase) ||
-                n.Value.Official.Equals(fullName, StringComparison.InvariantCultureIgnoreCase)) is true);
-    }
+        => CountryData.TryFindByFullName(fullName, out var country)
+            ? country
+            : null;
 
     /// <summary>
     /// Search by Alpha 2 code or Alpha 3 code.
@@ -67,11 +50,9 @@ public static class RestCountriesService
     /// <param name="countryCode">Alpha 2 or Alpha 3 code.</param>
     /// <returns>The country which code is provided.</returns>
     public static Country? GetCountryByCode(string countryCode)
-    {
-        return Data.FirstOrDefault(c =>
-            c.Cca2.Equals(countryCode, StringComparison.InvariantCultureIgnoreCase) ||
-            c.Cca3.Equals(countryCode, StringComparison.InvariantCultureIgnoreCase));
-    }
+        => CountryData.TryFindByCode(countryCode, out var country)
+            ? country
+            : null;
 
     /// <summary>
     /// Search by currency code, name or currency symbol.
@@ -81,14 +62,8 @@ public static class RestCountriesService
     /// <param name="currency">The currency of the desired countries.</param>
     /// <returns>Countries using the corresponding currency.</returns>
     public static IEnumerable<Country> GetCountriesByCurrency(string currency)
-    {
-        return Data
-            .Where(c => c.Currencies?.Any(cc =>
-                cc.Key.Equals(currency, StringComparison.InvariantCultureIgnoreCase) ||
-                cc.Value.Name?.Equals(currency, StringComparison.InvariantCultureIgnoreCase) is true ||
-                cc.Value.Symbol?.Equals(currency, StringComparison.InvariantCultureIgnoreCase) is true) is true)
-            .OrderBy(c => c.Name.Common);
-    }
+        => SortedCountryCache.GetCountries()
+            .Where(country => country.UsesCurrency(currency));
 
     /// <summary>
     /// Search by language spoken the language name or code can be used.
@@ -98,13 +73,8 @@ public static class RestCountriesService
     /// <param name="language">The language name or code.</param>
     /// <returns>Countries that speak the provided language.</returns>
     public static IEnumerable<Country> GetCountriesByLanguage(string language)
-    {
-        return Data
-            .Where(c => c.Languages?.Any(l =>
-                l.Key.Equals(language, StringComparison.InvariantCultureIgnoreCase) ||
-                l.Value.Equals(language, StringComparison.InvariantCultureIgnoreCase)) is true)
-            .OrderBy(c => c.Name.Common);
-    }
+        => SortedCountryCache.GetCountries()
+            .Where(country => country.SpeaksLanguage(language));
 
     /// <summary>
     /// Get the name of all countries.
@@ -120,19 +90,15 @@ public static class RestCountriesService
         string translationLanguage = TranslationLanguage.English,
         bool useCommonName = true)
     {
-        if (string.IsNullOrWhiteSpace(translationLanguage) ||
-            translationLanguage.Equals(TranslationLanguage.English, StringComparison.InvariantCultureIgnoreCase))
+        var language = string.IsNullOrWhiteSpace(translationLanguage) || translationLanguage.Equals(TranslationLanguage.English, SearchComparison)
+            ? TranslationLanguage.English
+            : translationLanguage;
+
+        if (language is not TranslationLanguage.English && CountryData.HasTranslationsIn(language) is false)
         {
-            return Data
-                .Select(c => useCommonName ? c.Name.Common : c.Name.Official)
-                .OrderBy(c => c);
+            return [];
         }
 
-        return Data
-            .Where(c => c.Translations.ContainsKey(translationLanguage))
-            .Select(c => c.Translations[translationLanguage])
-            .Select(t => useCommonName ? t.Common : t.Official)
-            .Where(c => c is not null)
-            .OrderBy(c => c);
+        return SortedCountryCache.GetNames(language, useCommonName);
     }
 }

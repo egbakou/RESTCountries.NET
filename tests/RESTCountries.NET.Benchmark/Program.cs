@@ -1,4 +1,5 @@
-﻿using BenchmarkDotNet.Running;
-using RESTCountries.NET.Benchmark;
+using BenchmarkDotNet.Running;
 
-BenchmarkRunner.Run<RestCountriesServiceBenchmark>();
+BenchmarkSwitcher
+    .FromAssembly(typeof(Program).Assembly)
+    .Run(args);
