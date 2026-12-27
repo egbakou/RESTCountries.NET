@@ -22,28 +22,24 @@ env:
 
 jobs:
   build:
-
+    # The library targets netstandard2.1; tests target .NET 11.
+    name: Build and test
     runs-on: ubuntu-latest
     permissions:
       contents: read
-    strategy: 
-      matrix:
-        dotnet-version: [ 8.0.x, 9.0.x , 10.0.x ]
 
-    name: Dotnet ${{ matrix.dotnet-version }}
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       with:
         persist-credentials: false
+
     - name: Setup .NET
       uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6
       with:
-        dotnet-version: ${{ matrix.dotnet-version }}
+        global-json-file: global.json
 
     - name: Build
-      run: dotnet build --configuration Release
-      working-directory: ./src/RESTCountries.NET
+      run: dotnet build RESTCountries.NET.slnx --configuration Release
 
     - name: Run unit tests
-      run: dotnet test --configuration Release
-      working-directory: ./tests/RESTCountries.NET.Tests
+      run: dotnet test RESTCountries.NET.slnx --configuration Release --no-build
