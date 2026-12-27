@@ -40,8 +40,6 @@ dotnet run -c Release --project tests/RESTCountries.NET.Benchmark -- --inProcess
 
 - Keep `netstandard2.1` and the v3 public API, because existing apps depend on them. New properties are fine; renames
   and removals are breaking changes.
-- The `net10.0` target has the same public API. It is marked AOT compatible, so the build fails on code that would break
-  in trimmed or Native AOT apps.
 - All callers share data that is loaded once, so return read-only collections and never the internal arrays.
 - Public parameters stay non-nullable (`string`, not `string?`) and get no null checks: a nullable type would tell
   callers that `null` is allowed.

@@ -1,8 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
-		<TargetFrameworks>netstandard2.1;net10.0</TargetFrameworks>
-		<IsAotCompatible Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net10.0'))">true</IsAotCompatible>
+		<TargetFramework>netstandard2.1</TargetFramework>
 		<AssemblyName>RESTCountries.NET</AssemblyName>
 		<RootNamespace>RESTCountries.NET</RootNamespace>
 		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
@@ -31,7 +30,7 @@
 		<DebugSymbols>true</DebugSymbols>
 		<DebugType>portable</DebugType>
 		<Optimize>true</Optimize>
-		<GenerateDocumentationFile>true</GenerateDocumentationFile>
+		<DocumentationFile>bin\Release\RESTCountries.NET.xml</DocumentationFile>
 	</PropertyGroup>
 
 	<ItemGroup>
@@ -50,7 +49,7 @@
 		<None Include="..\..\THIRD-PARTY-NOTICES.md" Pack="true" PackagePath="\" />
 	</ItemGroup>
 
-	<ItemGroup Condition=" '$(TargetFramework)' == 'netstandard2.1' ">
+	<ItemGroup>
 		<PackageReference Include="System.Text.Json" Version="10.0.16" />
 	</ItemGroup>
 
