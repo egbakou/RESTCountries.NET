@@ -33,7 +33,7 @@ public static class TranslationLanguage
     /// <summary>
     /// Arabic language.
     /// </summary>
-    public const string Arabic = "arb";
+    public const string Arabic = "ara";
 
     /// <summary>
     /// Breton language.
@@ -81,6 +81,11 @@ public static class TranslationLanguage
     public const string Hungarian = "hun";
 
     /// <summary>
+    /// Indonesian language.
+    /// </summary>
+    public const string Indonesian = "ind";
+
+    /// <summary>
     /// Italian language.
     /// </summary>
     public const string Italian = "ita";
@@ -111,9 +116,19 @@ public static class TranslationLanguage
     public const string Polish = "pol";
 
     /// <summary>
+    /// Portuguese language.
+    /// </summary>
+    public const string Portuguese = "por";
+
+    /// <summary>
     /// Russian language.
     /// </summary>
     public const string Russian = "rus";
+
+    /// <summary>
+    /// Serbian language.
+    /// </summary>
+    public const string Serbian = "srp";
 
     /// <summary>
     /// Slovak language.
