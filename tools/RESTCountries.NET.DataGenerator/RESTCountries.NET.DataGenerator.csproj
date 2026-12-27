@@ -10,7 +10,7 @@
 
   <ItemGroup>
     <PackageReference Include="NodaTime" Version="3.3.7" />
-    <PackageReference Include="System.CommandLine" Version="3.0.0" />
+    <PackageReference Include="System.CommandLine" Version="3.0.1" />
   </ItemGroup>
 
   <ItemGroup>
