@@ -1,16 +1,15 @@
 ﻿using System.Text.Json.Serialization;
 
-namespace RESTCountries.NET.Models
+namespace RESTCountries.NET.Models;
+
+/// <summary>
+/// Capital Information class.
+/// </summary>
+public class CapitalInformation
 {
     /// <summary>
-    /// Capital Information class.
+    /// Gets or sets gPS coordinates of the capital. [latitude, longitude].
     /// </summary>
-    public class CapitalInformation
-    {
-        /// <summary>
-        /// Gets or sets gPS coordinates of the capital. [latitude, longitude].
-        /// </summary>
-        [JsonPropertyName("latlng")]
-        public double[] Latlng { get; set; }
-    }
+    [JsonPropertyName("latlng")]
+    public double[] Latlng { get; set; }
 }

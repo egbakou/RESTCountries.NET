@@ -1,22 +1,21 @@
 ﻿using System.Text.Json.Serialization;
 
-namespace RESTCountries.NET.Models
+namespace RESTCountries.NET.Models;
+
+/// <summary>
+/// Postal code class.
+/// </summary>
+public class PostalCode
 {
     /// <summary>
-    /// Postal code class.
+    /// Gets or sets the postal code format.
     /// </summary>
-    public class PostalCode
-    {
-        /// <summary>
-        /// Gets or sets the postal code format.
-        /// </summary>
-        [JsonPropertyName("format")]
-        public string Format { get; set; }
+    [JsonPropertyName("format")]
+    public string Format { get; set; }
 
-        /// <summary>
-        /// Gets or sets regex pattern for the postal code.
-        /// </summary>
-        [JsonPropertyName("regex")]
-        public string Regex { get; set; }
-    }
+    /// <summary>
+    /// Gets or sets regex pattern for the postal code.
+    /// </summary>
+    [JsonPropertyName("regex")]
+    public string Regex { get; set; }
 }
