@@ -13,33 +13,40 @@ env:
   PACKAGE_TEST_VERSION: "1.0.0"
 
 jobs:
-  verify-nuget-key:
+  verify-nuget-login:
     if: github.event.release.prerelease == true
     runs-on: ubuntu-latest
     permissions:
       contents: read
+      id-token: write
     steps:
-      - name: Check NuGet API key validity # zizmor: ignore[use-trusted-publishing]
+      - name: Get a temporary NuGet API key
+        id: nuget-login
+        uses: NuGet/login@8d196754b4036150537f80ac539e15c2f1028841 # v1.2.0
+        with:
+          user: ${{ secrets.NUGET_USER }}
+
+      - name: Check that the temporary key can publish
         run: |
-          echo "Downloading $PACKAGE_NAME $PACKAGE_TEST_VERSION to validate API key"
+          echo "Downloading $PACKAGE_NAME $PACKAGE_TEST_VERSION to validate the temporary API key"
           if ! curl -fsSL -o "$PACKAGE_NAME.$PACKAGE_TEST_VERSION.nupkg" \
             "https://www.nuget.org/api/v2/package/$PACKAGE_NAME/$PACKAGE_TEST_VERSION"; then
             echo "::error::Failed to download test package"
             exit 1
           fi
 
-          echo "Pushing package to verify NuGet API key validity"
+          echo "Pushing package to verify the temporary API key"
           if ! dotnet nuget push "$PACKAGE_NAME.$PACKAGE_TEST_VERSION.nupkg" \
-            -k $NUGET_AUTH_TOKEN \
+            -k "$NUGET_AUTH_TOKEN" \
             -s https://api.nuget.org/v3/index.json \
             --skip-duplicate; then
-            echo "::error::NuGet API key is invalid or expired. Rotate the NUGET_API_KEY secret and retry."
+            echo "::error::NuGet refused the temporary API key. Check the trusted publishing policy for cd-pre-check.yml on nuget.org."
             exit 1
           fi
 
-          echo "API key is valid"
+          echo "Trusted publishing works"
           rm -f "$PACKAGE_NAME.$PACKAGE_TEST_VERSION.nupkg"
         env:
-          NUGET_AUTH_TOKEN: ${{ secrets.NUGET_API_KEY }}
+          NUGET_AUTH_TOKEN: ${{ steps.nuget-login.outputs.NUGET_API_KEY }}
 
 
