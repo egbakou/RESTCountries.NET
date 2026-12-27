@@ -81,11 +81,10 @@ autolabeler:
   - label: "refactor"
     title:
       - "/^refactor/i"
+      - "/^style/i"
   - label: "documentation"
     title:
       - "/^docs?/i"
-    files:
-      - "*.md"
   - label: "performance"
     title:
       - "/^perf/i"
