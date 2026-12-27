@@ -1,6 +1,8 @@
 # RESTCountries.NET
 A completely offline library to get information about countries.
 
+RESTCountries.NET is an independent, offline library. It is not affiliated with restcountries.com and does not call its API.
+
 Documentation of the previous versions can be found [here](https://github.com/egbakou/RESTCountries.NET/blob/main/LEGACY_README_V2.md).
 
 ## Version 3 features
@@ -34,7 +36,7 @@ Example:
 - Just get name and capital city of all countries.
 - Get country names in French language or Spanish language.
 
-The default language for the country name is English, but you can also get the name in other languages such as: **Arabic, Breton, Czech, Welsh, German, Estonian, Finnish, French, Croatian, Hungarian, Italian, Japanese, Korean, Dutch, Persian, Polish, Russian, Slovak, Spanish, Swedish, Turkish, Urdu and Chinese**.
+The default language for the country name is English, but you can also get the name in other languages such as: **Arabic, Breton, Chinese, Croatian, Czech, Dutch, Estonian, Finnish, French, German, Hungarian, Indonesian, Italian, Japanese, Korean, Persian, Polish, Portuguese, Russian, Serbian, Slovak, Spanish, Swedish, Turkish, Urdu and Welsh**.
 
 ## Usage
 
@@ -139,7 +141,7 @@ public class Country
     public bool? Independent { get; set; }
 
     /// <summary>
-    /// Status of the country. check out the https://restcountries.com/ for more info.
+    /// ISO 3166-1 status of the country (eg. "officially-assigned", "user-assigned").
     /// </summary>
     public string? Status { get; set; }
 
@@ -239,14 +241,14 @@ public class Country
     public Car? Car { get; set; }
     
     /// <summary>
-    /// List of timezones.
+    /// Standard UTC offsets of the country's time zones (eg. "UTC+01:00"), from the IANA tz database.
+    /// Overseas territories with their own ISO code (eg. French Polynesia) are listed on their own entry.
     /// </summary>
     public string[] Timezones { get; set; }
 
     /// <summary>
-    /// Continent of the country. Only one continent is possible.
-    /// The data source taken from https://restcountries.com/ return a list of
-    /// one continent. That's why it's an array.
+    /// Continents of the country. Usually one; transcontinental countries have several
+    /// (eg. Russia and Turkey: Europe and Asia).
     /// </summary>
     public string[] Continents { get; set; }
 
@@ -256,7 +258,7 @@ public class Country
     public Flag Flag { get; set; }
 
     /// <summary>
-    /// The week start by which day ? (eg. Sunday, Monday, ...)
+    /// First day of the week in calendars (eg. "monday", "sunday"), from Unicode CLDR.
     /// </summary>
     public string StartOfWeek { get; set; }
 
@@ -272,6 +274,25 @@ public class Country
 }
 ```
 
+## Data sources
+
+Country data comes from the sources below and does not express any political position.
+
+The library is fully offline: the data is embedded in the package and refreshed by a
+[generator](https://github.com/egbakou/RESTCountries.NET/blob/main/tools/RESTCountries.NET.DataGenerator) from these sources:
+
+| Data | Source | License |
+| --- | --- | --- |
+| Names, translations, codes, currencies, languages, calling codes, capital, geography, demonyms | [mledoze/countries](https://github.com/mledoze/countries) | [ODbL-1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
+| Time zones | [IANA tz database](https://www.iana.org/time-zones) via [Noda Time](https://nodatime.org/) | Public domain |
+| Start of week | [Unicode CLDR](https://cldr.unicode.org/) | [Unicode-3.0](https://www.unicode.org/license.txt) |
+| Flag images | [flagcdn.com](https://flagcdn.com/) | |
+
+FIFA codes, car signs, continents, capital coordinates, postal code formats, map links
+and Welsh/Indonesian translations are maintained by hand in
+[`curated.json`](https://github.com/egbakou/RESTCountries.NET/blob/main/tools/RESTCountries.NET.DataGenerator/curated.json).
+See [THIRD-PARTY-NOTICES.md](https://github.com/egbakou/RESTCountries.NET/blob/main/THIRD-PARTY-NOTICES.md).
+
 ## Created by: Laurent Egbakou
 
 - LinkedIn: [Laurent Egbakou](https://www.linkedin.com/in/laurentegbakou/)
@@ -279,7 +300,8 @@ public class Country
 
 ## License
 
-The MIT License (MIT) see [License file](https://github.com/egbakou/RESTCountries.NET/blob/master/LICENSE)
+The code is licensed under the MIT License (MIT), see [License file](https://github.com/egbakou/RESTCountries.NET/blob/main/LICENSE).
+The embedded data is licensed by its sources, see [Data sources](#data-sources).
 
 ## Contribution
 
