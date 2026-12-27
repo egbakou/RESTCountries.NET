@@ -131,9 +131,62 @@ from the main (upstream) repository:
 
 ### Developer Environment
 
-- The latest .NET 6 SDK is required.
+- The .NET 11 SDK is required.
 
 - Visual Studio / Rider / Vs Code / Your preferred IDE
+
+### Updating the country data
+
+`src/RESTCountries.NET/Data/data.json` is generated; do not edit it by hand. Regenerate it with:
+
+```shell
+dotnet run --project tools/RESTCountries.NET.DataGenerator
+```
+
+| Data | Comes from | To fix or update it |
+| --- | --- | --- |
+| Names, codes, translations, currencies, languages, borders, area... | [mledoze/countries](https://github.com/mledoze/countries) | Fix it upstream; the next run picks it up |
+| Time zones | IANA tz database bundled with Noda Time (`TimeZoneSource`) | Update the `NodaTime` package |
+| Start of week | Unicode CLDR (`CldrWeekSource`) | Nothing to do |
+| FIFA code, car, continents, capital coordinates, postal codes, maps | `tools/RESTCountries.NET.DataGenerator/curated.json` | Edit the file |
+
+Run it before each release and commit the updated `data.json`. It prints a Markdown summary of what changed:
+
+```shell
+# Compare with data.json on disk (only the changes since you last ran it)
+dotnet run --project tools/RESTCountries.NET.DataGenerator
+
+# Compare with the last release and save the summary, for example for the release notes
+dotnet run --project tools/RESTCountries.NET.DataGenerator -- --since v3.6.1 --summary changes.md
+```
+
+`--since` accepts any git tag, branch or commit. It only changes what the summary compares with:
+`data.json` itself is always rebuilt from the sources.
+
+If mledoze/countries has a wrong value, report it there. Until it is fixed, you can correct it in the country's
+`curated.json` entry. Corrections use the mledoze field names and are merged into its data; `null` removes a key:
+
+```json
+"corrections": {
+  "languages": { "bar": null, "deu": "German" }
+}
+```
+
+`curated.json` is the only data no source updates. Its facts rarely change (driving side, FIFA codes,
+capitals...), and the summary tells you when to look: if a capital changes upstream, it shows a
+**Review curated.json** line asking you to check that country's `capitalInfo` coordinates.
+Users can also report wrong curated values with an issue or a pull request.
+
+The generator validates everything before writing and stops with a clear message when:
+
+- **A source is unavailable or returns something unexpected.** `data.json` is left untouched, so the
+  library keeps shipping the last good data. If a source disappears for good, replace its class in
+  `tools/RESTCountries.NET.DataGenerator/Sources/`; each source lives in one file.
+- **Upstream adds a country.** Add its entry to `curated.json`.
+- **A correction is no longer needed.** mledoze/countries fixed the value: remove it from `corrections`.
+- **A curated value looks wrong.** A map link is not `https://` or is used twice, a postal code format does not
+  match its regex, or a capital is too far from its country. Fix the value in `curated.json`.
+- **A territory has no tz database zone.** Add `timezones` to its `curated.json` entry.
 
 ### <a name="rules"></a> Coding Rules
 

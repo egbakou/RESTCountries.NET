@@ -1,0 +1,7390 @@
+{
+  "AD": {
+    "fifa": "AND",
+    "car": {
+      "signs": ["AND"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [42.5, 1.52]
+    },
+    "postalCode": {
+      "format": "AD###",
+      "regex": "^(?:AD)?(\\d{3})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/JqAnacWE2qEznKgw7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/9407"
+    },
+    "translations": {
+      "cym": {
+        "official": "Tywysogaeth Andorra",
+        "common": "Andorra"
+      },
+      "ind": {
+        "official": "Kepangeranan Andora",
+        "common": "Andora"
+      }
+    }
+  },
+  "AE": {
+    "fifa": "UAE",
+    "car": {
+      "signs": ["UAE"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [24.47, 54.37]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/AZZTDA6GzVAnKMVd8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/307763"
+    },
+    "translations": {
+      "cym": {
+        "official": "United Arab Emirates",
+        "common": "United Arab Emirates"
+      },
+      "ind": {
+        "official": "Perserikatan Emirat Arab",
+        "common": "Emirat Arab"
+      }
+    }
+  },
+  "AF": {
+    "fifa": "AFG",
+    "car": {
+      "signs": ["AFG"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [34.52, 69.18]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/BXBGw7yUUFknCfva9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/303427"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Islamaidd Affganistan",
+        "common": "Affganistan"
+      },
+      "ind": {
+        "official": "Republik Islam Afganistan",
+        "common": "Afganistan"
+      }
+    }
+  },
+  "AG": {
+    "fifa": "ATG",
+    "car": {
+      "signs": ["AG"],
+      "side": "left"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [17.12, -61.85]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/fnye4wGJ1RzC9jpX9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/536900"
+    },
+    "translations": {
+      "cym": {
+        "official": "Antigwa a Barbiwda",
+        "common": "Antigwa a Barbiwda"
+      },
+      "ind": {
+        "official": "Antigua dan Barbuda",
+        "common": "Antigua dan Barbuda"
+      }
+    }
+  },
+  "AI": {
+    "fifa": "AIA",
+    "car": {
+      "signs": ["GB"],
+      "side": "left"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [18.22, -63.05]
+    },
+    "postalCode": {
+      "format": "AI-2640",
+      "regex": "^(?:AI-?)?2640$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/3KgLnEyN7amdno2p9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2177161"
+    },
+    "translations": {
+      "cym": {
+        "official": "Anguilla",
+        "common": "Anguilla"
+      },
+      "ind": {
+        "official": "Anguilla",
+        "common": "Anguilla"
+      }
+    }
+  },
+  "AL": {
+    "fifa": "ALB",
+    "car": {
+      "signs": ["AL"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [41.32, 19.82]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/BzN9cTuj68ZA8SyZ8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/53292"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Albania",
+        "common": "Albania"
+      },
+      "ind": {
+        "official": "Republik Albania",
+        "common": "Albania"
+      }
+    }
+  },
+  "AM": {
+    "fifa": "ARM",
+    "car": {
+      "signs": ["AM"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [40.17, 44.5]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/azWUtK9bUQYEyccbA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/364066"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Armenia",
+        "common": "Armenia"
+      },
+      "ind": {
+        "official": "Republik Armenia",
+        "common": "Armenia"
+      }
+    }
+  },
+  "AO": {
+    "fifa": "ANG",
+    "car": {
+      "signs": ["ANG"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-8.83, 13.22]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/q42Qbf1BmQL3fuZg9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/195267"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Angola",
+        "common": "Angola"
+      },
+      "ind": {
+        "official": "Republik Angola",
+        "common": "Angola"
+      }
+    }
+  },
+  "AQ": {
+    "fifa": "",
+    "car": {
+      "signs": [""],
+      "side": "right"
+    },
+    "continents": ["Antarctica"],
+    "capitalInfo": {
+      "latlng": []
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/kyBuJriu4itiXank7",
+      "openStreetMaps": "https://www.openstreetmap.org/node/36966060"
+    },
+    "translations": {
+      "cym": {
+        "official": "Yr Antarctig",
+        "common": "Yr Antarctig"
+      },
+      "ind": {
+        "official": "Antarktik",
+        "common": "Antartika"
+      }
+    }
+  },
+  "AR": {
+    "fifa": "ARG",
+    "car": {
+      "signs": ["RA"],
+      "side": "right"
+    },
+    "continents": ["South America"],
+    "capitalInfo": {
+      "latlng": [-34.58, -58.67]
+    },
+    "postalCode": {
+      "format": "@####@@@",
+      "regex": "^[A-Z]?\\d{4}[A-Z]{0,3}$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/Z9DXNxhf2o93kvyc6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/286393"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth yr Ariannin",
+        "common": "Ariannin"
+      },
+      "ind": {
+        "official": "Republik Argentina",
+        "common": "Argentina"
+      }
+    }
+  },
+  "AS": {
+    "fifa": "ASA",
+    "car": {
+      "signs": ["USA"],
+      "side": "right"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [-14.27, -170.7]
+    },
+    "postalCode": {
+      "format": "96799",
+      "regex": "^96799(?:-\\d{4})?$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/Re9ePMjwP1sFCBFA6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2177187"
+    },
+    "translations": {
+      "cym": {
+        "official": "American Samoa",
+        "common": "American Samoa"
+      },
+      "ind": {
+        "official": "Samoa Amerika",
+        "common": "Samoa Amerika"
+      }
+    }
+  },
+  "AT": {
+    "fifa": "AUT",
+    "car": {
+      "signs": ["A"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [48.2, 16.37]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/pCWpWQhznHyRzQcu9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/16239"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Awstria",
+        "common": "Awstria"
+      },
+      "ind": {
+        "official": "Republik Austria",
+        "common": "Austria"
+      }
+    },
+    "corrections": {
+      "languages": {
+        "bar": null,
+        "deu": "German"
+      }
+    }
+  },
+  "AU": {
+    "fifa": "AUS",
+    "car": {
+      "signs": ["AUS"],
+      "side": "left"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [-35.27, 149.13]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/DcjaDa7UbhnZTndH6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/80500"
+    },
+    "translations": {
+      "cym": {
+        "official": "Cymanwlad Awstralia",
+        "common": "Awstralia"
+      },
+      "ind": {
+        "official": "Australia",
+        "common": "Australia"
+      }
+    }
+  },
+  "AW": {
+    "fifa": "ARU",
+    "car": {
+      "signs": [],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [12.52, -70.03]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/8hopbQqifHAgyZyg8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1231749"
+    },
+    "translations": {
+      "cym": {
+        "official": "Aruba",
+        "common": "Aruba"
+      },
+      "ind": {
+        "official": "Aruba",
+        "common": "Aruba"
+      }
+    }
+  },
+  "AX": {
+    "fifa": "",
+    "car": {
+      "signs": [""],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [60.12, 19.9]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(?:FI)?(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/ewFb3vYsfUmVCoSb8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1650407"
+    },
+    "translations": {
+      "cym": {
+        "official": "Åland Islands",
+        "common": "Åland Islands"
+      },
+      "ind": {
+        "official": "Kepulauan Åland",
+        "common": "Aland"
+      }
+    }
+  },
+  "AZ": {
+    "fifa": "AZE",
+    "car": {
+      "signs": ["AZ"],
+      "side": "right"
+    },
+    "continents": ["Europe", "Asia"],
+    "capitalInfo": {
+      "latlng": [40.38, 49.87]
+    },
+    "postalCode": {
+      "format": "AZ ####",
+      "regex": "^(?:AZ )?(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/az3Zz7ar2aoB9AUc6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/364110"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Aserbaijan",
+        "common": "Aserbaijan"
+      },
+      "ind": {
+        "official": "Republik Azerbaijan",
+        "common": "Azerbaijan"
+      }
+    }
+  },
+  "BA": {
+    "fifa": "BIH",
+    "car": {
+      "signs": ["BIH"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [43.87, 18.42]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://www.google.com/maps/place/Bosnia+and+Herzegovina",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2528142"
+    },
+    "translations": {
+      "cym": {
+        "official": "Bosnia a Hercegovina",
+        "common": "Bosnia a Hercegovina"
+      },
+      "ind": {
+        "official": "Bosnia dan Herzegovina",
+        "common": "Bosnia dan Herzegovina"
+      }
+    }
+  },
+  "BB": {
+    "fifa": "BRB",
+    "car": {
+      "signs": ["BDS"],
+      "side": "left"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [13.1, -59.62]
+    },
+    "postalCode": {
+      "format": "BB#####",
+      "regex": "^(?:BB)?(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/2m36v8STvbGAWd9c7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/547511"
+    },
+    "translations": {
+      "cym": {
+        "official": "Barbados",
+        "common": "Barbados"
+      },
+      "ind": {
+        "official": "Barbados",
+        "common": "Barbados"
+      }
+    }
+  },
+  "BD": {
+    "fifa": "BAN",
+    "car": {
+      "signs": ["BD"],
+      "side": "left"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [23.72, 90.4]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/op6gmLbHcvv6rLhH6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/184640"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Pobl Bangladesh",
+        "common": "Bangladesh"
+      },
+      "ind": {
+        "official": "Republik Rakyat Banglades",
+        "common": "Banglades"
+      }
+    }
+  },
+  "BE": {
+    "fifa": "BEL",
+    "car": {
+      "signs": ["B"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [50.83, 4.33]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/UQQzat85TCtPRXAL8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/52411"
+    },
+    "translations": {
+      "cym": {
+        "official": "Teyrnas Gwlad Belg",
+        "common": "Gwlad Belg"
+      },
+      "ind": {
+        "official": "Kerajaan Belgia",
+        "common": "Belgia"
+      }
+    }
+  },
+  "BF": {
+    "fifa": "BFA",
+    "car": {
+      "signs": ["BF"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [12.37, -1.52]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/rKRmpcMbFher2ozb7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192783"
+    },
+    "translations": {
+      "cym": {
+        "official": "Bwrcina Ffaso",
+        "common": "Bwrcina Ffaso"
+      },
+      "ind": {
+        "official": "Burkina Faso",
+        "common": "Burkina Faso"
+      }
+    }
+  },
+  "BG": {
+    "fifa": "BUL",
+    "car": {
+      "signs": ["BG"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [42.68, 23.32]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/F5uAhDGWzc3BrHfm9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/186382"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Bwlgaria",
+        "common": "Bwlgaria"
+      },
+      "ind": {
+        "official": "Republik Bulgaria",
+        "common": "Bulgaria"
+      }
+    }
+  },
+  "BH": {
+    "fifa": "BHR",
+    "car": {
+      "signs": ["BRN"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [26.23, 50.57]
+    },
+    "postalCode": {
+      "format": "####|###",
+      "regex": "^(\\d{3}\\d?)$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/5Zue99Zc6vFBHxzJ7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/378734"
+    },
+    "translations": {
+      "cym": {
+        "official": "Teyrnas Bahrein",
+        "common": "Bahrain"
+      },
+      "ind": {
+        "official": "Kerajaan Bahrain",
+        "common": "Bahrain"
+      }
+    }
+  },
+  "BI": {
+    "fifa": "BDI",
+    "car": {
+      "signs": ["RU"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-3.43, 29.93]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/RXPWoRrB9tfrJpUG7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/195269"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Bwrwndi",
+        "common": "Bwrwndi"
+      },
+      "ind": {
+        "official": "Republik Burundi",
+        "common": "Burundi"
+      }
+    }
+  },
+  "BJ": {
+    "fifa": "BEN",
+    "car": {
+      "signs": ["DY"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [6.48, 2.62]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/uMw1BsHEXQYgVFFu6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192784"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Benin",
+        "common": "Benin"
+      },
+      "ind": {
+        "official": "Republik Benin",
+        "common": "Benin"
+      }
+    }
+  },
+  "BL": {
+    "fifa": "",
+    "car": {
+      "signs": ["F"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [17.88, -62.85]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/Mc7GqH466S7AAk297",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/7552779"
+    },
+    "translations": {
+      "cym": {
+        "official": "Collectivity of Saint Barthélemy",
+        "common": "Saint Barthélemy"
+      },
+      "ind": {
+        "official": "Wilayah Jajahan Saint-Barthélemy",
+        "common": "Saint-Barthélemy"
+      }
+    }
+  },
+  "BM": {
+    "fifa": "BER",
+    "car": {
+      "signs": ["GB"],
+      "side": "left"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [32.28, -64.78]
+    },
+    "postalCode": {
+      "format": "@@ ##|@@ @@",
+      "regex": "^([A-Z]{2} ?(?:\\d{2}|[A-Z]{2}))$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/NLsRGNjTzDghTtAJA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1993208"
+    },
+    "translations": {
+      "cym": {
+        "official": "Bermiwda",
+        "common": "Bermiwda"
+      },
+      "ind": {
+        "official": "Bermuda",
+        "common": "Bermuda"
+      }
+    }
+  },
+  "BN": {
+    "fifa": "BRU",
+    "car": {
+      "signs": ["BRU"],
+      "side": "left"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [4.88, 114.93]
+    },
+    "postalCode": {
+      "format": "@@####",
+      "regex": "^([A-Z]{2}\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/4jb4CqBXhr8vNh579",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2103120"
+    },
+    "translations": {
+      "cym": {
+        "official": "Teyrnas Brwnei",
+        "common": "Brunei"
+      },
+      "ind": {
+        "official": "Brunei Darusalam",
+        "common": "Brunei Darusalam"
+      }
+    },
+    "corrections": {
+      "translations": {
+        "tur": {
+          "official": "Brunei Barış Ülkesi Devleti (Darü's-Selam)"
+        }
+      }
+    }
+  },
+  "BO": {
+    "fifa": "BOL",
+    "car": {
+      "signs": ["BOL"],
+      "side": "right"
+    },
+    "continents": ["South America"],
+    "capitalInfo": {
+      "latlng": [-19.02, -65.26]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/9DfnyfbxNM2g5U9b9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/252645"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Bolifia",
+        "common": "Bolifia"
+      },
+      "ind": {
+        "official": "Negara Plurinasional Bolivia",
+        "common": "Bolivia"
+      }
+    },
+    "corrections": {
+      "translations": {
+        "tur": {
+          "official": "Bolivya Çokuluslu Devleti"
+        }
+      }
+    }
+  },
+  "BQ": {
+    "fifa": "",
+    "car": {
+      "signs": [""],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [12.14, -68.27]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/4XVes1P6uEDTz77WA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1216720"
+    },
+    "translations": {
+      "cym": {
+        "official": "Bonaire, Sint Eustatius and Saba",
+        "common": "Caribbean Netherlands"
+      },
+      "ind": {
+        "official": "Kepulauan Belanda Karibia",
+        "common": "Belanda Karibia"
+      }
+    }
+  },
+  "BR": {
+    "fifa": "BRA",
+    "car": {
+      "signs": ["BR"],
+      "side": "right"
+    },
+    "continents": ["South America"],
+    "capitalInfo": {
+      "latlng": [-15.79, -47.88]
+    },
+    "postalCode": {
+      "format": "#####-###",
+      "regex": "^\\d{5}-?\\d{3}$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/waCKk21HeeqFzkNC9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/59470"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Ffederal Brasil",
+        "common": "Brasil"
+      },
+      "ind": {
+        "official": "Republik Federal Brasil",
+        "common": "Brasil"
+      }
+    }
+  },
+  "BS": {
+    "fifa": "BAH",
+    "car": {
+      "signs": ["BS"],
+      "side": "left"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [25.08, -77.35]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/1YzRs1BZrG8p8pmVA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/547469"
+    },
+    "translations": {
+      "cym": {
+        "official": "Cymanwlad y Bahamas",
+        "common": "Bahamas"
+      },
+      "ind": {
+        "official": "Persemakmuran Bahama",
+        "common": "Bahama"
+      }
+    }
+  },
+  "BT": {
+    "fifa": "BHU",
+    "car": {
+      "signs": ["BHT"],
+      "side": "left"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [27.47, 89.63]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/VEfXXBftTFLUpNgp8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/184629"
+    },
+    "translations": {
+      "cym": {
+        "official": "Teyrnas Bhwtan",
+        "common": "Bhwtan"
+      },
+      "ind": {
+        "official": "Kerajaan Butan",
+        "common": "Butan"
+      }
+    }
+  },
+  "BV": {
+    "fifa": "",
+    "car": {
+      "signs": [""],
+      "side": "right"
+    },
+    "continents": ["Antarctica"],
+    "capitalInfo": {
+      "latlng": []
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/7WRQAEKZb4uK36yi9",
+      "openStreetMaps": "https://www.openstreetmap.org/way/174996681"
+    },
+    "translations": {
+      "cym": {
+        "official": "Bouvet Island",
+        "common": "Bouvet Island"
+      },
+      "ind": {
+        "official": "Pulau Bouvet",
+        "common": "Pulau Bouvet"
+      }
+    },
+    "timezones": ["UTC+01:00"]
+  },
+  "BW": {
+    "fifa": "BOT",
+    "car": {
+      "signs": ["BW"],
+      "side": "left"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-24.63, 25.9]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/E364KeLy6N4JwxwQ8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1889339"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Botswana",
+        "common": "Botswana"
+      },
+      "ind": {
+        "official": "Republik Botswana",
+        "common": "Botswana"
+      }
+    }
+  },
+  "BY": {
+    "fifa": "BLR",
+    "car": {
+      "signs": ["BY"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [53.9, 27.57]
+    },
+    "postalCode": {
+      "format": "######",
+      "regex": "^(\\d{6})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/PJUDU3EBPSszCQcu6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/59065"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Belarws",
+        "common": "Belarws"
+      },
+      "ind": {
+        "official": "Republik Belarus",
+        "common": "Belarus"
+      }
+    }
+  },
+  "BZ": {
+    "fifa": "BLZ",
+    "car": {
+      "signs": ["BH"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [17.25, -88.77]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/jdCccpdLodm1uTmo9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/287827"
+    },
+    "translations": {
+      "cym": {
+        "official": "Belîs",
+        "common": "Belîs"
+      },
+      "ind": {
+        "official": "Beliza",
+        "common": "Beliza"
+      }
+    }
+  },
+  "CA": {
+    "fifa": "CAN",
+    "car": {
+      "signs": ["CDN"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [45.42, -75.7]
+    },
+    "postalCode": {
+      "format": "@#@ #@#",
+      "regex": "^([ABCEGHJKLMNPRSTVXY]\\d[ABCEGHJKLMNPRSTVWXYZ]) ?(\\d[ABCEGHJKLMNPRSTVWXYZ]\\d)$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/jmEVLugreeqiZXxbA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1428125"
+    },
+    "translations": {
+      "cym": {
+        "official": "Canada",
+        "common": "Canada"
+      },
+      "ind": {
+        "official": "Kanada",
+        "common": "Kanada"
+      }
+    }
+  },
+  "CC": {
+    "fifa": "",
+    "car": {
+      "signs": ["AUS"],
+      "side": "left"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [-12.17, 96.83]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/3eCdKVpVfMcZyKcK6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/82636"
+    },
+    "translations": {
+      "cym": {
+        "official": "Tiriogaeth yr Ynysoedd Cocos (Keeling)",
+        "common": "Ynysoedd Cocos"
+      },
+      "ind": {
+        "official": "Wilayah Kepulauan Cocos (Keeling)",
+        "common": "Kepulauan Cocos (Keeling)"
+      }
+    }
+  },
+  "CD": {
+    "fifa": "COD",
+    "car": {
+      "signs": ["CGO"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-4.32, 15.3]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/KfhNVn6VqdZXWu8n9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192795"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Ddemocrataidd Congo",
+        "common": "Gweriniaeth Ddemocrataidd Congo"
+      },
+      "ind": {
+        "official": "Republik Demokratik Kongo",
+        "common": "Republik Demokratik Kongo"
+      }
+    }
+  },
+  "CF": {
+    "fifa": "CTA",
+    "car": {
+      "signs": ["RCA"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [4.37, 18.58]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/51V8dsi2rGYC9n3c9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192790"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Canolbarth Affrica",
+        "common": "Gweriniaeth Canolbarth Affrica"
+      },
+      "ind": {
+        "official": "Republik Afrika Tengah",
+        "common": "Afrika Tengah"
+      }
+    }
+  },
+  "CG": {
+    "fifa": "CGO",
+    "car": {
+      "signs": ["RCB"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-4.25, 15.28]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/Phf5dDDKdfCtuBTb6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192794"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth y Congo",
+        "common": "Gweriniaeth y Congo"
+      },
+      "ind": {
+        "official": "Republik Kongo",
+        "common": "Kongo"
+      }
+    }
+  },
+  "CH": {
+    "fifa": "SUI",
+    "car": {
+      "signs": ["CH"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [46.92, 7.47]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/uVuZcXaxSx5jLyEC9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/51701"
+    },
+    "translations": {
+      "cym": {
+        "official": "Swiss Confederation",
+        "common": "Switzerland"
+      },
+      "ind": {
+        "official": "Konfederasi Swis",
+        "common": "Swis"
+      }
+    }
+  },
+  "CI": {
+    "fifa": "CIV",
+    "car": {
+      "signs": ["CI"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [6.82, -5.27]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/wKsmN7f5qAeNtGjP6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192779"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Côte d'Ivoire",
+        "common": "Ivory Coast"
+      },
+      "ind": {
+        "official": "Republik Pantai Gading",
+        "common": "Pantai Gading"
+      }
+    }
+  },
+  "CK": {
+    "fifa": "COK",
+    "car": {
+      "signs": ["NZ"],
+      "side": "left"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [-21.2, -159.77]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/nrGZrvWRGB4WHgDC9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2184233"
+    },
+    "translations": {
+      "cym": {
+        "official": "Ynysoedd Cook",
+        "common": "Ynysoedd Cook"
+      },
+      "ind": {
+        "official": "Kepulauan Cook",
+        "common": "Kepulauan Cook"
+      }
+    }
+  },
+  "CL": {
+    "fifa": "CHI",
+    "car": {
+      "signs": ["RCH"],
+      "side": "right"
+    },
+    "continents": ["South America"],
+    "capitalInfo": {
+      "latlng": [-33.45, -70.67]
+    },
+    "postalCode": {
+      "format": "#######",
+      "regex": "^(\\d{7})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/XboxyNHh2fAjCPNn9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/167454"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Chile",
+        "common": "Chile"
+      },
+      "ind": {
+        "official": "Republik Cili",
+        "common": "Cili"
+      }
+    },
+    "corrections": {
+      "translations": {
+        "tur": {
+          "official": "Şili Cumhuriyeti",
+          "common": "Şili"
+        }
+      }
+    }
+  },
+  "CM": {
+    "fifa": "CMR",
+    "car": {
+      "signs": ["CAM"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [3.85, 11.5]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/JqiipHgFboG3rBJh9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192830"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Camerŵn",
+        "common": "Camerŵn"
+      },
+      "ind": {
+        "official": "Republik Kamerun",
+        "common": "Kamerun"
+      }
+    }
+  },
+  "CN": {
+    "fifa": "CHN",
+    "car": {
+      "signs": [""],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [39.92, 116.38]
+    },
+    "postalCode": {
+      "format": "######",
+      "regex": "^(\\d{6})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/p9qC6vgiFRRXzvGi7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/270056"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Pobl Tsieina",
+        "common": "Tsieina"
+      },
+      "ind": {
+        "official": "Republik Rakyat Tiongkok",
+        "common": "Tiongkok"
+      }
+    },
+    "corrections": {
+      "translations": {
+        "tur": {
+          "official": "Çin Halk Cumhuriyeti",
+          "common": "Çin"
+        }
+      }
+    }
+  },
+  "CO": {
+    "fifa": "COL",
+    "car": {
+      "signs": ["CO"],
+      "side": "right"
+    },
+    "continents": ["South America"],
+    "capitalInfo": {
+      "latlng": [4.71, -74.07]
+    },
+    "postalCode": {
+      "format": "######",
+      "regex": "^(\\d{6})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/zix9qNFX69E9yZ2M6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/120027"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Colombia",
+        "common": "Colombia"
+      },
+      "ind": {
+        "official": "Republik Kolombia",
+        "common": "Kolombia"
+      }
+    }
+  },
+  "CR": {
+    "fifa": "CRC",
+    "car": {
+      "signs": ["CR"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [9.93, -84.09]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/RFiwytjvNrpfKN7k6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/287667"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Costa Rica",
+        "common": "Costa Rica"
+      },
+      "ind": {
+        "official": "Republik Kosta Rika",
+        "common": "Kosta Rika"
+      }
+    }
+  },
+  "CU": {
+    "fifa": "CUB",
+    "car": {
+      "signs": ["CU"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [23.12, -82.35]
+    },
+    "postalCode": {
+      "format": "CP #####",
+      "regex": "^(?:CP ?)?(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/1dDw1QfZspfMUTm99",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/307833"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Ciwba",
+        "common": "Ciwba"
+      },
+      "ind": {
+        "official": "Republik Kuba",
+        "common": "Kuba"
+      }
+    }
+  },
+  "CV": {
+    "fifa": "CPV",
+    "car": {
+      "signs": ["CV"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [14.92, -23.52]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/Kc9vy5ChjuiAgMfXA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/535774"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Cabo Verde",
+        "common": "Penrhyn Verde"
+      },
+      "ind": {
+        "official": "Republik Tanjung Hijau",
+        "common": "Tanjung Hijau"
+      }
+    }
+  },
+  "CW": {
+    "fifa": "CUW",
+    "car": {
+      "signs": ["CW"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [12.1, -68.92]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/9D3hTeA3qKaRT7S16",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1216719"
+    },
+    "translations": {
+      "cym": {
+        "official": "Country of Curaçao",
+        "common": "Curaçao"
+      },
+      "ind": {
+        "official": "Negara Curaçao",
+        "common": "Curaçao"
+      }
+    }
+  },
+  "CX": {
+    "fifa": "",
+    "car": {
+      "signs": ["AUS"],
+      "side": "left"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [-10.42, 105.68]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/ZC17hHsQZpShN5wk9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/6365444"
+    },
+    "translations": {
+      "cym": {
+        "official": "Tiriogaeth yr Ynys y Nadolig",
+        "common": "Ynys y Nadolig"
+      },
+      "ind": {
+        "official": "Wilayah Pulau Natal",
+        "common": "Pulau Natal"
+      }
+    }
+  },
+  "CY": {
+    "fifa": "CYP",
+    "car": {
+      "signs": ["CY"],
+      "side": "left"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [35.17, 33.37]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/77hPBRdLid8yD5Bm7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/307787"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Cyprus",
+        "common": "Cyprus"
+      },
+      "ind": {
+        "official": "Republik Siprus",
+        "common": "Siprus"
+      }
+    }
+  },
+  "CZ": {
+    "fifa": "CZE",
+    "car": {
+      "signs": ["CZ"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [50.08, 14.47]
+    },
+    "postalCode": {
+      "format": "### ##",
+      "regex": "^\\d{3}\\s?\\d{2}$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/47dmgeXMZyhDHyQW8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/51684"
+    },
+    "translations": {
+      "cym": {
+        "official": "Y Weriniaeth Tsiec",
+        "common": "Y Weriniaeth Tsiec"
+      },
+      "ind": {
+        "official": "Republik Ceko",
+        "common": "Ceko"
+      }
+    },
+    "corrections": {
+      "translations": {
+        "tur": {
+          "official": "Çek Cumhuriyeti",
+          "common": "Çekya"
+        }
+      }
+    }
+  },
+  "DE": {
+    "fifa": "GER",
+    "car": {
+      "signs": ["D"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [52.52, 13.4]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/mD9FBMq1nvXUBrkv6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/51477"
+    },
+    "translations": {
+      "cym": {
+        "official": "Federal Republic of Germany",
+        "common": "Germany"
+      },
+      "ind": {
+        "official": "Republik Federal Jerman",
+        "common": "Jerman"
+      }
+    }
+  },
+  "DJ": {
+    "fifa": "DJI",
+    "car": {
+      "signs": ["DJI"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [11.58, 43.15]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/V1HWfzN3bS1kwf4C6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192801"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Jibwti",
+        "common": "Jibwti"
+      },
+      "ind": {
+        "official": "Republik Jibuti",
+        "common": "Jibuti"
+      }
+    }
+  },
+  "DK": {
+    "fifa": "DEN",
+    "car": {
+      "signs": ["DK"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [55.67, 12.58]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/UddGPN7hAyrtpFiT6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/50046"
+    },
+    "translations": {
+      "cym": {
+        "official": "Teyrnas Denmarc",
+        "common": "Denmarc"
+      },
+      "ind": {
+        "official": "Kerajaan Denmark",
+        "common": "Denmark"
+      }
+    }
+  },
+  "DM": {
+    "fifa": "DMA",
+    "car": {
+      "signs": ["WD"],
+      "side": "left"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [15.3, -61.4]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/HSKdHYpFC8oHHuyV7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/307823"
+    },
+    "translations": {
+      "cym": {
+        "official": "Cymanwlad Dominica",
+        "common": "Dominica"
+      },
+      "ind": {
+        "official": "Persemakmuran Dominika",
+        "common": "Dominika"
+      }
+    }
+  },
+  "DO": {
+    "fifa": "DOM",
+    "car": {
+      "signs": ["DOM"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [18.47, -69.9]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/soxooTHxEeiAbn3UA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/307828"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Dominica",
+        "common": "Gweriniaeth Dominica"
+      },
+      "ind": {
+        "official": "Republik Dominika",
+        "common": "Republik Dominika"
+      }
+    }
+  },
+  "DZ": {
+    "fifa": "ALG",
+    "car": {
+      "signs": ["DZ"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [36.75, 3.05]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/RsAyAfyaiNVb8DpW8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192756"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Ddemocrataidd Pobl Algeria",
+        "common": "Algeria"
+      },
+      "ind": {
+        "official": "Republik Demokratik Rakyat Aljazair",
+        "common": "Aljazair"
+      }
+    }
+  },
+  "EC": {
+    "fifa": "ECU",
+    "car": {
+      "signs": ["EC"],
+      "side": "right"
+    },
+    "continents": ["South America"],
+    "capitalInfo": {
+      "latlng": [-0.22, -78.5]
+    },
+    "postalCode": {
+      "format": "@####@",
+      "regex": "^([a-zA-Z]\\d{4}[a-zA-Z])$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/TbX8hUW4gcbRPZiK7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/108089"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Ecwador",
+        "common": "Ecwador"
+      },
+      "ind": {
+        "official": "Republik Ekuador",
+        "common": "Ekuador"
+      }
+    }
+  },
+  "EE": {
+    "fifa": "EST",
+    "car": {
+      "signs": ["EST"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [59.43, 24.72]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/6SsynwGUodL1sDvq8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/79510"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Estonia",
+        "common": "Estonia"
+      },
+      "ind": {
+        "official": "Republik Estonia",
+        "common": "Estonia"
+      }
+    }
+  },
+  "EG": {
+    "fifa": "EGY",
+    "car": {
+      "signs": ["EG"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [30.05, 31.25]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/uoDRhXbsqjG6L7VG7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1473947"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Arabaidd yr Aifft",
+        "common": "Yr Aifft"
+      },
+      "ind": {
+        "official": "Republik Arab Mesir",
+        "common": "Mesir"
+      }
+    }
+  },
+  "EH": {
+    "fifa": "",
+    "car": {
+      "signs": [""],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [27.14, -13.19]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/7nU3mB69vP6zQp7A8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2559126"
+    },
+    "translations": {
+      "cym": {
+        "official": "Sahrawi Arab Democratic Republic",
+        "common": "Western Sahara"
+      },
+      "ind": {
+        "official": "Republik Demokratik Arab Sahrawi",
+        "common": "Sahara Barat"
+      }
+    }
+  },
+  "ER": {
+    "fifa": "ERI",
+    "car": {
+      "signs": ["ER"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [15.33, 38.93]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/HRyqUpnPwwG6jY5j6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/296961"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gwladwriaeth Eritrea",
+        "common": "Eritrea"
+      },
+      "ind": {
+        "official": "Negara Eritrea",
+        "common": "Eritrea"
+      }
+    }
+  },
+  "ES": {
+    "fifa": "ESP",
+    "car": {
+      "signs": ["E"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [40.4, -3.68]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/138JaXW8EZzRVitY9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1311341"
+    },
+    "translations": {
+      "cym": {
+        "official": "Kingdom of Spain",
+        "common": "Spain"
+      },
+      "ind": {
+        "official": "Kerajaan Spanyol",
+        "common": "Spanyol"
+      }
+    },
+    "corrections": {
+      "languages": {
+        "cat": "Catalan",
+        "eus": "Basque",
+        "glg": "Galician"
+      }
+    }
+  },
+  "ET": {
+    "fifa": "ETH",
+    "car": {
+      "signs": ["ETH"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [9.03, 38.7]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/2Q4hQWCbhuZLj3fG6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192800"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Ddemocrataidd Ffederal Ethiopia",
+        "common": "Ethiopia"
+      },
+      "ind": {
+        "official": "Republik Demokratik Federal Etiopia",
+        "common": "Etiopia"
+      }
+    }
+  },
+  "FI": {
+    "fifa": "FIN",
+    "car": {
+      "signs": ["FIN"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [60.17, 24.93]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(?:FI)?(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/HjgWDCNKRAYHrkMn8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/54224"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Finland",
+        "common": "Finland"
+      },
+      "ind": {
+        "official": "Republik Finlandia",
+        "common": "Finlandia"
+      }
+    }
+  },
+  "FJ": {
+    "fifa": "FIJ",
+    "car": {
+      "signs": ["FJI"],
+      "side": "left"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [-18.13, 178.42]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/r9fhDqoLZdg1zmE99",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/571747"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Fiji",
+        "common": "Fiji"
+      },
+      "ind": {
+        "official": "Republik Fiji",
+        "common": "Fiji"
+      }
+    }
+  },
+  "FK": {
+    "fifa": "",
+    "car": {
+      "signs": ["GB"],
+      "side": "left"
+    },
+    "continents": ["South America"],
+    "capitalInfo": {
+      "latlng": [-51.7, -57.85]
+    },
+    "postalCode": {
+      "format": "FIQQ 1ZZ",
+      "regex": "^FIQQ\\s?1ZZ$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/TZH1x7AGanQKifNk7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2185374"
+    },
+    "translations": {
+      "cym": {
+        "official": "Falkland Islands",
+        "common": "Falkland Islands"
+      },
+      "ind": {
+        "official": "Kepulauan Falkland",
+        "common": "Kepulauan Falkland atau Kepulauan Malvinas"
+      }
+    }
+  },
+  "FM": {
+    "fifa": "",
+    "car": {
+      "signs": ["FSM"],
+      "side": "right"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [6.92, 158.15]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/LLcnofC5LxZsJXTo8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/571802"
+    },
+    "translations": {
+      "cym": {
+        "official": "Federated States of Micronesia",
+        "common": "Micronesia"
+      },
+      "ind": {
+        "official": "Negara Federasi Mikronesia",
+        "common": "Mikronesia"
+      }
+    }
+  },
+  "FO": {
+    "fifa": "FRO",
+    "car": {
+      "signs": ["FO"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [62.01, -6.77]
+    },
+    "postalCode": {
+      "format": "###",
+      "regex": "^(?:FO)?(\\d{3})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/6sTru4SmHdEVcNkM6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/52939"
+    },
+    "translations": {
+      "cym": {
+        "official": "Faroe Islands",
+        "common": "Faroe Islands"
+      },
+      "ind": {
+        "official": "Kepulauan Faroe",
+        "common": "Kepulauan Faroe"
+      }
+    }
+  },
+  "FR": {
+    "fifa": "FRA",
+    "car": {
+      "signs": ["F"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [48.87, 2.33]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/g7QxxSFsWyTPKuzd7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1403916"
+    },
+    "translations": {
+      "cym": {
+        "official": "French Republic",
+        "common": "France"
+      },
+      "ind": {
+        "official": "Republik Prancis",
+        "common": "Prancis"
+      }
+    }
+  },
+  "GA": {
+    "fifa": "GAB",
+    "car": {
+      "signs": ["G"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [0.38, 9.45]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/vyRSkqw1H1fnq4ry6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192793"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gabonese Republic",
+        "common": "Gabon"
+      },
+      "ind": {
+        "official": "Republik Gabon",
+        "common": "Gabon"
+      }
+    }
+  },
+  "GB": {
+    "fifa": "",
+    "car": {
+      "signs": ["UK"],
+      "side": "left"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [51.5, -0.08]
+    },
+    "postalCode": {
+      "format": "@# #@@|@## #@@|@@# #@@|@@## #@@|@#@ #@@|@@#@ #@@|GIR0AA",
+      "regex": "^(?:([Gg][Ii][Rr]\\s?0[Aa]{2})|((([A-Za-z][0-9]{1,2})|(([A-Za-z][A-Ha-hJ-Yj-y][0-9]{1,2})|(([A-Za-z][0-9][A-Za-z])|([A-Za-z][A-Ha-hJ-Yj-y][0-9]?[A-Za-z]))))\\s?[0-9][A-Za-z]{2}))$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/FoDtc3UKMkFsXAjHA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/62149"
+    },
+    "translations": {
+      "cym": {
+        "official": "United Kingdom of Great Britain and Northern Ireland",
+        "common": "United Kingdom"
+      },
+      "ind": {
+        "official": "Perserikatan Kerajaan Britania Raya dan Irlandia Utara",
+        "common": "Inggris"
+      }
+    }
+  },
+  "GD": {
+    "fifa": "GRN",
+    "car": {
+      "signs": ["WG"],
+      "side": "left"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [12.05, -61.75]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/rqWyfUAt4xhvk1Zy9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/550727"
+    },
+    "translations": {
+      "cym": {
+        "official": "Grenada",
+        "common": "Grenada"
+      },
+      "ind": {
+        "official": "Grenada",
+        "common": "Grenada"
+      }
+    }
+  },
+  "GE": {
+    "fifa": "GEO",
+    "car": {
+      "signs": ["GE"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [41.68, 44.83]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/bvCaGBePR1ZEDK5cA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/28699"
+    },
+    "translations": {
+      "cym": {
+        "official": "Georgia",
+        "common": "Georgia"
+      },
+      "ind": {
+        "official": "Georgia",
+        "common": "Georgia"
+      }
+    }
+  },
+  "GF": {
+    "fifa": "",
+    "car": {
+      "signs": ["F"],
+      "side": "right"
+    },
+    "continents": ["South America"],
+    "capitalInfo": {
+      "latlng": [4.94, -52.33]
+    },
+    "postalCode": {
+      "format": "973##",
+      "regex": "^((97|98)3\\d{2})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/NJawFwMzG7YtCrVP7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2502058"
+    },
+    "translations": {
+      "cym": {
+        "official": "Guiana",
+        "common": "French Guiana"
+      },
+      "ind": {
+        "official": "Guyana Prancis",
+        "common": "Guyana Prancis"
+      }
+    }
+  },
+  "GG": {
+    "fifa": "",
+    "car": {
+      "signs": ["GBG"],
+      "side": "left"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [49.45, -2.54]
+    },
+    "postalCode": {
+      "format": "GY# #@@|GY## #@@",
+      "regex": "^GY\\d{1,2}\\s?\\d[ABD-HJLN-UW-Z]{2}$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/6kXnQU5QvEZMD9VB7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/270009"
+    },
+    "translations": {
+      "cym": {
+        "official": "Bailiwick of Guernsey",
+        "common": "Guernsey"
+      },
+      "ind": {
+        "official": "Bailiwick Guernsey",
+        "common": "Guernsey"
+      }
+    }
+  },
+  "GH": {
+    "fifa": "GHA",
+    "car": {
+      "signs": ["GH"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [5.55, -0.22]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/Avy5RSmdsXFBaiXq8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192781"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Ghana",
+        "common": "Ghana"
+      },
+      "ind": {
+        "official": "Republik Gana",
+        "common": "Gana"
+      }
+    }
+  },
+  "GI": {
+    "fifa": "GIB",
+    "car": {
+      "signs": ["GBZ"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [36.13, -5.35]
+    },
+    "postalCode": {
+      "format": "GX11 1AA",
+      "regex": "^GX11\\s?1AA$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/CEoHAs1t6byCBhHFA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1278736"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gibraltar",
+        "common": "Gibraltar"
+      },
+      "ind": {
+        "official": "Gibraltar",
+        "common": "Gibraltar"
+      }
+    }
+  },
+  "GL": {
+    "fifa": "",
+    "car": {
+      "signs": ["DK"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [64.18, -51.75]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/j3289UPEQXt1ceSy8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2184073"
+    },
+    "translations": {
+      "cym": {
+        "official": "Greenland",
+        "common": "Greenland"
+      },
+      "ind": {
+        "official": "Grinlandia",
+        "common": "Grinlandia"
+      }
+    }
+  },
+  "GM": {
+    "fifa": "GAM",
+    "car": {
+      "signs": ["WAG"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [13.45, -16.57]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/bbGBCxxtfD2A9Z4m6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192774"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of the Gambia",
+        "common": "Gambia"
+      },
+      "ind": {
+        "official": "Republik Gambia",
+        "common": "Gambia"
+      }
+    }
+  },
+  "GN": {
+    "fifa": "GUI",
+    "car": {
+      "signs": ["RG"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [9.5, -13.7]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/8J5oM5sA4Ayr1ZYGA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192778"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Guinea",
+        "common": "Guinea"
+      },
+      "ind": {
+        "official": "Republik Ginea",
+        "common": "Ginea"
+      }
+    }
+  },
+  "GP": {
+    "fifa": "",
+    "car": {
+      "signs": ["F"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [16.03, -61.73]
+    },
+    "postalCode": {
+      "format": "971##",
+      "regex": "^((97|98)\\d{3})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/Dy9R2EufJtoWm8UN9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/7109289"
+    },
+    "translations": {
+      "cym": {
+        "official": "Guadeloupe",
+        "common": "Guadeloupe"
+      },
+      "ind": {
+        "official": "Guadeloupe",
+        "common": "Guadeloupe"
+      }
+    }
+  },
+  "GQ": {
+    "fifa": "EQG",
+    "car": {
+      "signs": ["GQ"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [1.59, 10.82]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/ucWfFd8aW1FbGMva9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192791"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Gini Gyhydeddol",
+        "common": "Gini Gyhydeddol"
+      },
+      "ind": {
+        "official": "Republik Ginea Ekuator",
+        "common": "Ginea Ekuator"
+      }
+    }
+  },
+  "GR": {
+    "fifa": "GRE",
+    "car": {
+      "signs": ["GR"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [37.98, 23.73]
+    },
+    "postalCode": {
+      "format": "### ##",
+      "regex": "^(\\d{3} ?\\d{2})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/LHGcAvuRyD2iKECC6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192307"
+    },
+    "translations": {
+      "cym": {
+        "official": "Hellenic Republic",
+        "common": "Greece"
+      },
+      "ind": {
+        "official": "Republik Yunani",
+        "common": "Yunani"
+      }
+    }
+  },
+  "GS": {
+    "fifa": "",
+    "car": {
+      "signs": [""],
+      "side": "left"
+    },
+    "continents": ["Antarctica"],
+    "capitalInfo": {
+      "latlng": [-54.28, -36.5]
+    },
+    "postalCode": {
+      "format": "SIQQ 1ZZ",
+      "regex": "^SIQQ\\s?1ZZ$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/mJzdaBwKBbm2B81q9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1983628"
+    },
+    "translations": {
+      "cym": {
+        "official": "South Georgia and the South Sandwich Islands",
+        "common": "South Georgia"
+      },
+      "ind": {
+        "official": "Georgia Selatan dan Kepulauan Sandwich Selatan",
+        "common": "Georgia Selatan dan Kepulauan Sandwich Selatan"
+      }
+    },
+    "corrections": {
+      "currencies": {
+        "SHP": null,
+        "GBP": {
+          "name": "British pound",
+          "symbol": "£"
+        }
+      }
+    }
+  },
+  "GT": {
+    "fifa": "GUA",
+    "car": {
+      "signs": ["GCA"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [14.62, -90.52]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/JoRAbem4Hxb9FYbVA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1521463"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Guatemala",
+        "common": "Guatemala"
+      },
+      "ind": {
+        "official": "Republik Guatemala",
+        "common": "Guatemala"
+      }
+    }
+  },
+  "GU": {
+    "fifa": "GUM",
+    "car": {
+      "signs": ["USA"],
+      "side": "right"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [13.48, 144.75]
+    },
+    "postalCode": {
+      "format": "969##",
+      "regex": "^(969\\d{2})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/Xfnq2i279b18cH3C9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/306001"
+    },
+    "translations": {
+      "cym": {
+        "official": "Guam",
+        "common": "Guam"
+      },
+      "ind": {
+        "official": "Guam",
+        "common": "Guam"
+      }
+    }
+  },
+  "GW": {
+    "fifa": "GNB",
+    "car": {
+      "signs": ["RGB"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [11.85, -15.58]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/5Wyaz17miUc1zLc67",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192776"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Guinea-Bissau",
+        "common": "Guinea-Bissau"
+      },
+      "ind": {
+        "official": "Republik Ginea dan Bisau",
+        "common": "Ginea dan Bisau"
+      }
+    }
+  },
+  "GY": {
+    "fifa": "GUY",
+    "car": {
+      "signs": ["GUY"],
+      "side": "left"
+    },
+    "continents": ["South America"],
+    "capitalInfo": {
+      "latlng": [6.8, -58.15]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/DFsme2xEeugUAsCx5",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/287083"
+    },
+    "translations": {
+      "cym": {
+        "official": "Co-operative Republic of Guyana",
+        "common": "Guyana"
+      },
+      "ind": {
+        "official": "Republik Kooperatif Guyana",
+        "common": "Guyana"
+      }
+    }
+  },
+  "HK": {
+    "fifa": "HKG",
+    "car": {
+      "signs": ["HK"],
+      "side": "left"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [22.267, 114.188]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/1sEnNmT47ffrC8MU8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/913110"
+    },
+    "translations": {
+      "cym": {
+        "official": "Hong Kong Special Administrative Region of the People's Republic of China",
+        "common": "Hong Kong"
+      },
+      "ind": {
+        "official": "Daerah Administratif Khusus Republik Rakyat Tiongkok Hong Kong",
+        "common": "Hong Kong"
+      }
+    },
+    "corrections": {
+      "translations": {
+        "tur": {
+          "official": "Çin Halk Cumhuriyeti Hong Kong Özel İdari Bölgesi"
+        }
+      }
+    }
+  },
+  "HM": {
+    "fifa": "",
+    "car": {
+      "signs": [""],
+      "side": "right"
+    },
+    "continents": ["Antarctica"],
+    "capitalInfo": {
+      "latlng": []
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/k5FBAiVaVyozuYeA7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2177227"
+    },
+    "translations": {
+      "cym": {
+        "official": "Heard Island and McDonald Islands",
+        "common": "Heard Island and McDonald Islands"
+      },
+      "ind": {
+        "official": "Pulau Heard dan Kepulauan McDonald",
+        "common": "Pulau Heard dan Kepulauan McDonald"
+      }
+    },
+    "timezones": ["UTC+05:00"]
+  },
+  "HN": {
+    "fifa": "HON",
+    "car": {
+      "signs": ["HN"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [14.1, -87.22]
+    },
+    "postalCode": {
+      "format": "#####|@@####",
+      "regex": "^(?:\\d{5}|[A-Z]{2}\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/BbeJK8Sk2VkMHbdF8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/287670"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Honduras",
+        "common": "Honduras"
+      },
+      "ind": {
+        "official": "Republik Honduras",
+        "common": "Honduras"
+      }
+    }
+  },
+  "HR": {
+    "fifa": "CRO",
+    "car": {
+      "signs": ["HR"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [45.8, 16]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(?:HR)?(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/qSG6xTKUmrYpwmGQ6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/214885"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Croatia",
+        "common": "Croatia"
+      },
+      "ind": {
+        "official": "Republik Kroasia",
+        "common": "Kroasia"
+      }
+    }
+  },
+  "HT": {
+    "fifa": "HAI",
+    "car": {
+      "signs": ["RH"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [18.53, -72.33]
+    },
+    "postalCode": {
+      "format": "HT####",
+      "regex": "^(?:HT)?(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/9o13xtjuUdqFnHbn9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/307829"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Haiti",
+        "common": "Haiti"
+      },
+      "ind": {
+        "official": "Republik Haiti",
+        "common": "Haiti"
+      }
+    }
+  },
+  "HU": {
+    "fifa": "HUN",
+    "car": {
+      "signs": ["H"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [47.5, 19.08]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/9gfPupm5bffixiFJ6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/21335"
+    },
+    "translations": {
+      "cym": {
+        "official": "Hungary",
+        "common": "Hungary"
+      },
+      "ind": {
+        "official": "Hungaria",
+        "common": "Hungaria"
+      }
+    }
+  },
+  "ID": {
+    "fifa": "IDN",
+    "car": {
+      "signs": ["RI"],
+      "side": "left"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [-6.17, 106.82]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://www.google.com/maps/place/Indonesia",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/304751"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Indonesia",
+        "common": "Indonesia"
+      },
+      "ind": {
+        "official": "Republik Indonesia",
+        "common": "Indonesia"
+      }
+    }
+  },
+  "IE": {
+    "fifa": "IRL",
+    "car": {
+      "signs": ["IRL"],
+      "side": "left"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [53.32, -6.23]
+    },
+    "postalCode": {
+      "format": "@## @@@@",
+      "regex": "^(?:D6W|[AC-FHKNPRTV-Y]\\d{2})\\s?[AC-FHKNPRTV-Y0-9]{4}$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/hxd1BKxgpchStzQC6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/62273"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Ireland",
+        "common": "Ireland"
+      },
+      "ind": {
+        "official": "Republik Irlandia",
+        "common": "Irlandia"
+      }
+    }
+  },
+  "IL": {
+    "fifa": "ISR",
+    "car": {
+      "signs": ["IL"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [31.77, 35.23]
+    },
+    "postalCode": {
+      "format": "#######",
+      "regex": "^(\\d{7}|\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/6UY1AH8XeafVwdC97",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1473946"
+    },
+    "translations": {
+      "cym": {
+        "official": "State of Israel",
+        "common": "Israel"
+      }
+    }
+  },
+  "IM": {
+    "fifa": "",
+    "car": {
+      "signs": ["GBM"],
+      "side": "left"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [54.15, -4.48]
+    },
+    "postalCode": {
+      "format": "IM# #@@|IM## #@@",
+      "regex": "^IM\\d{1,2}\\s?\\d[ABD-HJLN-UW-Z]{2}$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/4DqVHDgVaFgnh8ZV8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/62269"
+    },
+    "translations": {
+      "cym": {
+        "official": "Isle of Man",
+        "common": "Isle of Man"
+      },
+      "ind": {
+        "official": "Pulau Man",
+        "common": "Pulau Man"
+      }
+    }
+  },
+  "IN": {
+    "fifa": "IND",
+    "car": {
+      "signs": ["IND"],
+      "side": "left"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [28.6, 77.2]
+    },
+    "postalCode": {
+      "format": "######",
+      "regex": "^(\\d{6})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/WSk3fLwG4vtPQetp7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/304716"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of India",
+        "common": "India"
+      },
+      "ind": {
+        "official": "Republik India",
+        "common": "India"
+      }
+    }
+  },
+  "IO": {
+    "fifa": "",
+    "car": {
+      "signs": ["GB"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [-7.3, 72.4]
+    },
+    "postalCode": {
+      "format": "BBND 1ZZ",
+      "regex": "^BBND\\s?1ZZ$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/bheNucgekVEYozoi6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1993867"
+    },
+    "translations": {
+      "cym": {
+        "official": "Tiriogaeth Brydeinig Cefnfor India",
+        "common": "Tiriogaeth Brydeinig Cefnfor India"
+      },
+      "ind": {
+        "official": "Wilayah Samudra Hindia Britania Raya",
+        "common": "Wilayah Samudra Hindia Britania Raya"
+      }
+    }
+  },
+  "IQ": {
+    "fifa": "IRQ",
+    "car": {
+      "signs": ["IRQ"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [33.33, 44.4]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/iL8Bmy1sUCW9fUk18",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/304934"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Iraq",
+        "common": "Iraq"
+      },
+      "ind": {
+        "official": "Republik Irak",
+        "common": "Irak"
+      }
+    }
+  },
+  "IR": {
+    "fifa": "IRN",
+    "car": {
+      "signs": ["IR"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [35.7, 51.42]
+    },
+    "postalCode": {
+      "format": "##########",
+      "regex": "^(\\d{10})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/dMgEGuacBPGYQnjY7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/304938"
+    },
+    "translations": {
+      "cym": {
+        "official": "Islamic Republic of Iran",
+        "common": "Iran"
+      },
+      "ind": {
+        "official": "Republik Islam Iran",
+        "common": "Iran"
+      }
+    }
+  },
+  "IS": {
+    "fifa": "ISL",
+    "car": {
+      "signs": ["IS"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [64.15, -21.95]
+    },
+    "postalCode": {
+      "format": "###",
+      "regex": "^(\\d{3})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/WxFWSQuc3oamNxoE6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/299133"
+    },
+    "translations": {
+      "cym": {
+        "official": "Iceland",
+        "common": "Iceland"
+      },
+      "ind": {
+        "official": "Republik Islandia",
+        "common": "Islandia"
+      }
+    }
+  },
+  "IT": {
+    "fifa": "ITA",
+    "car": {
+      "signs": ["I"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [41.9, 12.48]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/8M1K27TDj7StTRTq8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/365331"
+    },
+    "translations": {
+      "cym": {
+        "official": "Italian Republic",
+        "common": "Italy"
+      },
+      "ind": {
+        "official": "Republik Italia",
+        "common": "Italia"
+      }
+    }
+  },
+  "JE": {
+    "fifa": "",
+    "car": {
+      "signs": ["GBJ"],
+      "side": "left"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [49.18, -2.1]
+    },
+    "postalCode": {
+      "format": "JE# #@@|JE## #@@",
+      "regex": "^JE\\d{1,2}\\s?\\d[ABD-HJLN-UW-Z]{2}$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/rXG8GZZtsqK92kTCA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/367988"
+    },
+    "translations": {
+      "cym": {
+        "official": "Bailiwick of Jersey",
+        "common": "Jersey"
+      },
+      "ind": {
+        "official": "Bailiwick Jersey",
+        "common": "Jersey"
+      }
+    }
+  },
+  "JM": {
+    "fifa": "JAM",
+    "car": {
+      "signs": ["JA"],
+      "side": "left"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [17.99702, -76.79358]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/Z8mQ6jxnRQKFwJy9A",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/555017"
+    },
+    "translations": {
+      "cym": {
+        "official": "Jamaica",
+        "common": "Jamaica"
+      },
+      "ind": {
+        "official": "Jamaika",
+        "common": "Jamaika"
+      }
+    },
+    "corrections": {
+      "idd": {
+        "suffixes": ["876", "658"]
+      }
+    }
+  },
+  "JO": {
+    "fifa": "JOR",
+    "car": {
+      "signs": ["HKJ"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [31.95, 35.93]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/ko1dzSDKg8Gsi9A98",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/184818"
+    },
+    "translations": {
+      "cym": {
+        "official": "Hashemite Kingdom of Jordan",
+        "common": "Jordan"
+      },
+      "ind": {
+        "official": "Kerajaan Hasyimiyah Yordania",
+        "common": "Yordania"
+      }
+    },
+    "corrections": {
+      "translations": {
+        "tur": {
+          "official": "Ürdün Hâşimi Krallığı",
+          "common": "Ürdün"
+        }
+      }
+    }
+  },
+  "JP": {
+    "fifa": "JPN",
+    "car": {
+      "signs": ["J"],
+      "side": "left"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [35.68, 139.75]
+    },
+    "postalCode": {
+      "format": "###-####",
+      "regex": "^\\d{3}-?\\d{4}$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/NGTLSCSrA8bMrvnX9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/382313"
+    },
+    "translations": {
+      "cym": {
+        "official": "Japan",
+        "common": "Japan"
+      },
+      "ind": {
+        "official": "Jepang",
+        "common": "Jepang"
+      }
+    }
+  },
+  "KE": {
+    "fifa": "KEN",
+    "car": {
+      "signs": ["EAK"],
+      "side": "left"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-1.28, 36.82]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/Ni9M7wcCxf8bJHLX8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192798"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Kenya",
+        "common": "Kenya"
+      },
+      "ind": {
+        "official": "Republik Kenya",
+        "common": "Kenya"
+      }
+    }
+  },
+  "KG": {
+    "fifa": "KGZ",
+    "car": {
+      "signs": ["KG"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [42.87, 74.6]
+    },
+    "postalCode": {
+      "format": "######",
+      "regex": "^(\\d{6})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/SKG8BSMMQVvxkRkB7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/178009"
+    },
+    "translations": {
+      "cym": {
+        "official": "Kyrgyz Republic",
+        "common": "Kyrgyzstan"
+      },
+      "ind": {
+        "official": "Republik Kirgistan",
+        "common": "Kirgistan"
+      }
+    }
+  },
+  "KH": {
+    "fifa": "CAM",
+    "car": {
+      "signs": ["KH"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [11.55, 104.92]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/nztQtFSrUXZymJaW8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/49898"
+    },
+    "translations": {
+      "cym": {
+        "official": "Teyrnas Cambodia",
+        "common": "Cambodia"
+      },
+      "ind": {
+        "official": "Kerajaan Kamboja",
+        "common": "Kamboja"
+      }
+    }
+  },
+  "KI": {
+    "fifa": "",
+    "car": {
+      "signs": ["KIR"],
+      "side": "left"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [1.33, 172.98]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/NBfYvrndW4skAimw9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/571178"
+    },
+    "translations": {
+      "cym": {
+        "official": "Independent and Sovereign Republic of Kiribati",
+        "common": "Kiribati"
+      },
+      "ind": {
+        "official": "Republik Kiribati",
+        "common": "Kiribati"
+      }
+    }
+  },
+  "KM": {
+    "fifa": "COM",
+    "car": {
+      "signs": ["COM"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-11.7, 43.23]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/eas4GP28C1GyStnu6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/535790"
+    },
+    "translations": {
+      "cym": {
+        "official": "Undeb y Comoros",
+        "common": "Y Comoros"
+      },
+      "ind": {
+        "official": "Perserikatan Komoro",
+        "common": "Komoro"
+      }
+    }
+  },
+  "KN": {
+    "fifa": "SKN",
+    "car": {
+      "signs": ["KN"],
+      "side": "left"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [17.3, -62.72]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/qiaVwcLVTXX3eoTNA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/536899"
+    },
+    "translations": {
+      "cym": {
+        "official": "Federation of Saint Christopher and Nevis",
+        "common": "Saint Kitts and Nevis"
+      },
+      "ind": {
+        "official": "Santo Kits dan Nevis",
+        "common": "Santo Kits dan Nevis"
+      }
+    }
+  },
+  "KP": {
+    "fifa": "PRK",
+    "car": {
+      "signs": [""],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [39.02, 125.75]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/9q5T2DMeH5JL7Tky6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192734"
+    },
+    "translations": {
+      "cym": {
+        "official": "Democratic People's Republic of Korea",
+        "common": "North Korea"
+      },
+      "ind": {
+        "official": "Republik Rakyat Demokratik Korea",
+        "common": "Korea Utara"
+      }
+    }
+  },
+  "KR": {
+    "fifa": "KOR",
+    "car": {
+      "signs": ["ROK"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [37.55, 126.98]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/7ecjaJXefjAQhxjGA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/307756"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Korea",
+        "common": "South Korea"
+      },
+      "ind": {
+        "official": "Republik Korea",
+        "common": "Korea Selatan"
+      }
+    }
+  },
+  "KW": {
+    "fifa": "KUW",
+    "car": {
+      "signs": ["KWT"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [29.37, 47.97]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/aqr3aNQjS1BAvksJ7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/305099"
+    },
+    "translations": {
+      "cym": {
+        "official": "State of Kuwait",
+        "common": "Kuwait"
+      },
+      "ind": {
+        "official": "Negara Kuwait",
+        "common": "Kuwait"
+      }
+    }
+  },
+  "KY": {
+    "fifa": "CAY",
+    "car": {
+      "signs": ["GB"],
+      "side": "left"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [19.3, -81.38]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/P3ZVXX3LH63t91hL8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/7269765"
+    },
+    "translations": {
+      "cym": {
+        "official": "Ynysoedd Cayman",
+        "common": "Ynysoedd Cayman"
+      },
+      "ind": {
+        "official": "Kepulauan Cayman",
+        "common": "Kepulauan Cayman"
+      }
+    }
+  },
+  "KZ": {
+    "fifa": "KAZ",
+    "car": {
+      "signs": ["KZ"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [51.16, 71.45]
+    },
+    "postalCode": {
+      "format": "######",
+      "regex": "^(\\d{6})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/8VohJGu7ShuzZYyeA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/214665"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Kazakhstan",
+        "common": "Kazakhstan"
+      },
+      "ind": {
+        "official": "Republik Kazakstan",
+        "common": "Kazakstan"
+      }
+    }
+  },
+  "LA": {
+    "fifa": "LAO",
+    "car": {
+      "signs": ["LAO"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [17.97, 102.6]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/F3asVB7sRKgSnwbE7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/49903"
+    },
+    "translations": {
+      "cym": {
+        "official": "Lao People's Democratic Republic",
+        "common": "Laos"
+      },
+      "ind": {
+        "official": "Republik Demokratik Rakyat Laos",
+        "common": "Laos"
+      }
+    }
+  },
+  "LB": {
+    "fifa": "LBN",
+    "car": {
+      "signs": ["RL"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [33.87, 35.5]
+    },
+    "postalCode": {
+      "format": "#### ####|####",
+      "regex": "^(\\d{4}(?: ?\\d{4})?)$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/Sz5VCU8UFBqMyTdc9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/184843"
+    },
+    "translations": {
+      "cym": {
+        "official": "Lebanese Republic",
+        "common": "Lebanon"
+      },
+      "ind": {
+        "official": "Republik Libanon",
+        "common": "Libanon"
+      }
+    }
+  },
+  "LC": {
+    "fifa": "LCA",
+    "car": {
+      "signs": ["WL"],
+      "side": "left"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [14, -61]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/4HhJ2jkPdSL9BPRcA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/550728"
+    },
+    "translations": {
+      "cym": {
+        "official": "Saint Lucia",
+        "common": "Saint Lucia"
+      },
+      "ind": {
+        "official": "Santa Lusia",
+        "common": "Santa Lusia"
+      }
+    }
+  },
+  "LI": {
+    "fifa": "LIE",
+    "car": {
+      "signs": ["FL"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [47.13, 9.52]
+    },
+    "postalCode": {
+      "format": "94##",
+      "regex": "^((94\\d{2}))$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/KNuHeiJzAPodwM7y6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1155955"
+    },
+    "translations": {
+      "cym": {
+        "official": "Principality of Liechtenstein",
+        "common": "Liechtenstein"
+      },
+      "ind": {
+        "official": "Kepangeranan Liktenstin",
+        "common": "Liktenstin"
+      }
+    }
+  },
+  "LK": {
+    "fifa": "SRI",
+    "car": {
+      "signs": ["CL"],
+      "side": "left"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [6.93, 79.85]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/VkPHoeFSfgzRQCDv8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/536807"
+    },
+    "translations": {
+      "cym": {
+        "official": "Democratic Socialist Republic of Sri Lanka",
+        "common": "Sri Lanka"
+      },
+      "ind": {
+        "official": "Republik Demokratik Sosialis Sri Lanka",
+        "common": "Sri Lanka"
+      }
+    }
+  },
+  "LR": {
+    "fifa": "LBR",
+    "car": {
+      "signs": ["LB"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [6.3, -10.8]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/4VsHsc2oeGeRL3wg6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192780"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Liberia",
+        "common": "Liberia"
+      },
+      "ind": {
+        "official": "Republik Liberia",
+        "common": "Liberia"
+      }
+    }
+  },
+  "LS": {
+    "fifa": "LES",
+    "car": {
+      "signs": ["LS"],
+      "side": "left"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-29.32, 27.48]
+    },
+    "postalCode": {
+      "format": "###",
+      "regex": "^(\\d{3})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/H8gJi5mL4Cmd1SF28",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2093234"
+    },
+    "translations": {
+      "cym": {
+        "official": "Kingdom of Lesotho",
+        "common": "Lesotho"
+      },
+      "ind": {
+        "official": "Kerajaan Lesoto",
+        "common": "Lesoto"
+      }
+    }
+  },
+  "LT": {
+    "fifa": "LTU",
+    "car": {
+      "signs": ["LT"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [54.68, 25.32]
+    },
+    "postalCode": {
+      "format": "LT-#####",
+      "regex": "^(?:LT-?)?(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/dd1s9rrLjrK2G8yY6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/72596"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Lithuania",
+        "common": "Lithuania"
+      },
+      "ind": {
+        "official": "Republik Lituania",
+        "common": "Lituania"
+      }
+    }
+  },
+  "LU": {
+    "fifa": "LUX",
+    "car": {
+      "signs": ["L"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [49.6, 6.12]
+    },
+    "postalCode": {
+      "format": "L-####",
+      "regex": "^(?:L-)?\\d{4}$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/L6b2AgndgHprt2Ko9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2171347#map=10/49.8167/6.1335"
+    },
+    "translations": {
+      "cym": {
+        "official": "Grand Duchy of Luxembourg",
+        "common": "Luxembourg"
+      },
+      "ind": {
+        "official": "Keharyapatihan Luksemburg",
+        "common": "Luksemburg"
+      }
+    }
+  },
+  "LV": {
+    "fifa": "LVA",
+    "car": {
+      "signs": ["LV"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [56.95, 24.1]
+    },
+    "postalCode": {
+      "format": "LV-####",
+      "regex": "^(?:LV-?)?(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/iQpUkH7ghq31ZtXe9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/72594"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Latvia",
+        "common": "Latvia"
+      },
+      "ind": {
+        "official": "Republik Latvia",
+        "common": "Latvia"
+      }
+    }
+  },
+  "LY": {
+    "fifa": "LBY",
+    "car": {
+      "signs": ["LAR"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [32.88, 13.17]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/eLgGnaQWcJEdYRMy5",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192758"
+    },
+    "translations": {
+      "cym": {
+        "official": "State of Libya",
+        "common": "Libya"
+      },
+      "ind": {
+        "official": "Negara Libya",
+        "common": "Libya"
+      }
+    }
+  },
+  "MA": {
+    "fifa": "MAR",
+    "car": {
+      "signs": ["MA"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [34.02, -6.82]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/6oMv3dyBZg3iaXQ5A",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/3630439"
+    },
+    "translations": {
+      "cym": {
+        "official": "Kingdom of Morocco",
+        "common": "Morocco"
+      },
+      "ind": {
+        "official": "Kerajaan Maroko",
+        "common": "Maroko"
+      }
+    }
+  },
+  "MC": {
+    "fifa": "",
+    "car": {
+      "signs": ["MC"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [43.73, 7.42]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/DGpndDot28bYdXYn7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1124039"
+    },
+    "translations": {
+      "cym": {
+        "official": "Principality of Monaco",
+        "common": "Monaco"
+      },
+      "ind": {
+        "official": "Kepangeranan Monako",
+        "common": "Monako"
+      }
+    }
+  },
+  "MD": {
+    "fifa": "MDA",
+    "car": {
+      "signs": ["MD"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [47.01, 28.9]
+    },
+    "postalCode": {
+      "format": "MD-####",
+      "regex": "^(?:MD-?)?\\d{4}$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/JjmyUuULujnDeFPf7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/58974"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Moldova",
+        "common": "Moldova"
+      },
+      "ind": {
+        "official": "Republik Moldova",
+        "common": "Moldova"
+      }
+    },
+    "corrections": {
+      "languages": {
+        "ron": "Romanian"
+      }
+    }
+  },
+  "ME": {
+    "fifa": "MNE",
+    "car": {
+      "signs": ["MNE"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [42.43, 19.27]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/4THX1fM7WqANuPbB8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/53296"
+    },
+    "translations": {
+      "cym": {
+        "official": "Montenegro",
+        "common": "Montenegro"
+      },
+      "ind": {
+        "official": "Montenegro",
+        "common": "Montenegro"
+      }
+    }
+  },
+  "MF": {
+    "fifa": "",
+    "car": {
+      "signs": ["F"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [18.07, -63.08]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/P9ho9QuJ9EAR28JEA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/63064"
+    },
+    "translations": {
+      "cym": {
+        "official": "Saint Martin",
+        "common": "Saint Martin"
+      },
+      "ind": {
+        "official": "Saint Martin",
+        "common": "Saint Martin"
+      }
+    },
+    "corrections": {
+      "latlng": [18.08333333, -63.05]
+    }
+  },
+  "MG": {
+    "fifa": "MAD",
+    "car": {
+      "signs": ["RM"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-18.92, 47.52]
+    },
+    "postalCode": {
+      "format": "###",
+      "regex": "^(\\d{3})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/AHQh2ABBaFW6Ngj26",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/447325"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Madagascar",
+        "common": "Madagascar"
+      },
+      "ind": {
+        "official": "Republik Madagaskar",
+        "common": "Madagaskar"
+      }
+    }
+  },
+  "MH": {
+    "fifa": "",
+    "car": {
+      "signs": ["MH"],
+      "side": "right"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [7.1, 171.38]
+    },
+    "postalCode": {
+      "format": "969##",
+      "regex": "^969[67]\\d(?:-\\d{4})?$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/A4xLi1XvcX88gi3W8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/571771"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of the Marshall Islands",
+        "common": "Marshall Islands"
+      },
+      "ind": {
+        "official": "Republik Kepulauan Marsal",
+        "common": "Kepulauan Marsal"
+      }
+    }
+  },
+  "MK": {
+    "fifa": "MKD",
+    "car": {
+      "signs": ["NMK"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [42, 21.43]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/55Q8MEnF6ACdu3q79",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/53293"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of North Macedonia",
+        "common": "North Macedonia"
+      },
+      "ind": {
+        "official": "Republik Masedonia Utara",
+        "common": "Masedonia Utara"
+      }
+    }
+  },
+  "ML": {
+    "fifa": "MLI",
+    "car": {
+      "signs": ["RMM"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [12.65, -8]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/u9mYJkCB19wyuzh27",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192785"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Mali",
+        "common": "Mali"
+      },
+      "ind": {
+        "official": "Republik Mali",
+        "common": "Mali"
+      }
+    }
+  },
+  "MM": {
+    "fifa": "MYA",
+    "car": {
+      "signs": ["MYA"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [19.76, 96.07]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/4jrZyJkDERUfHyp26",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/50371"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of the Union of Myanmar",
+        "common": "Myanmar"
+      },
+      "ind": {
+        "official": "Republik Perserikatan Myanmar",
+        "common": "Myanmar"
+      }
+    }
+  },
+  "MN": {
+    "fifa": "MNG",
+    "car": {
+      "signs": ["MGL"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [47.92, 106.91]
+    },
+    "postalCode": {
+      "format": "######",
+      "regex": "^(\\d{6})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/A1X7bMCKThBDNjzH6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/161033"
+    },
+    "translations": {
+      "cym": {
+        "official": "Mongolia",
+        "common": "Mongolia"
+      },
+      "ind": {
+        "official": "Mongolia",
+        "common": "Mongolia"
+      }
+    }
+  },
+  "MO": {
+    "fifa": "MAC",
+    "car": {
+      "signs": ["MO"],
+      "side": "left"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": []
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/whymRdk3dZFfAAs4A",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1867188"
+    },
+    "translations": {
+      "cym": {
+        "official": "Macao Special Administrative Region of the People's Republic of China",
+        "common": "Macau"
+      },
+      "ind": {
+        "official": "Daerah Administratif Khusus Makau Republik Rakyat Tiongkok",
+        "common": "Makau"
+      }
+    },
+    "corrections": {
+      "translations": {
+        "tur": {
+          "official": "Çin Halk Cumhuriyeti Makao Özel İdari Bölgesi"
+        }
+      }
+    }
+  },
+  "MP": {
+    "fifa": "",
+    "car": {
+      "signs": ["USA"],
+      "side": "right"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [15.2, 145.75]
+    },
+    "postalCode": {
+      "format": "9695#",
+      "regex": "^9695[012](?:-\\d{4})?$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/cpZ67knoRAcfu1417",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/306004"
+    },
+    "translations": {
+      "cym": {
+        "official": "Commonwealth of the Northern Mariana Islands",
+        "common": "Northern Mariana Islands"
+      },
+      "ind": {
+        "official": "Persemakmuran Kepulauan Mariana Utara",
+        "common": "Kepulauan Mariana Utara"
+      }
+    }
+  },
+  "MQ": {
+    "fifa": "",
+    "car": {
+      "signs": ["F"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [14.6, -61.08]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/87ER7sDAFU7JjcvR6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2473088"
+    },
+    "translations": {
+      "cym": {
+        "official": "Martinique",
+        "common": "Martinique"
+      },
+      "ind": {
+        "official": "Martinik",
+        "common": "Martinik"
+      }
+    }
+  },
+  "MR": {
+    "fifa": "MTN",
+    "car": {
+      "signs": ["RIM"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [18.07, -15.97]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/im2MmQ5jFjzxWBks5",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192763"
+    },
+    "translations": {
+      "cym": {
+        "official": "Islamic Republic of Mauritania",
+        "common": "Mauritania"
+      },
+      "ind": {
+        "official": "Republik Islam Mauritania",
+        "common": "Mauritania"
+      }
+    }
+  },
+  "MS": {
+    "fifa": "MSR",
+    "car": {
+      "signs": ["GB"],
+      "side": "left"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [16.7, -62.22]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/CSbe7UmxPmiwQB7GA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/537257"
+    },
+    "translations": {
+      "cym": {
+        "official": "Montserrat",
+        "common": "Montserrat"
+      },
+      "ind": {
+        "official": "Montserrat",
+        "common": "Montserrat"
+      }
+    }
+  },
+  "MT": {
+    "fifa": "MLT",
+    "car": {
+      "signs": ["M"],
+      "side": "left"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [35.88, 14.5]
+    },
+    "postalCode": {
+      "format": "@@@ ####",
+      "regex": "^[A-Z]{3}\\s?\\d{4}$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/skXCqguxDxxEKVk47",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/365307"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Malta",
+        "common": "Malta"
+      },
+      "ind": {
+        "official": "Republik Malta",
+        "common": "Malta"
+      }
+    }
+  },
+  "MU": {
+    "fifa": "MRI",
+    "car": {
+      "signs": ["MS"],
+      "side": "left"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-20.15, 57.48]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/PpKtZ4W3tir5iGrz7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/535828"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Mauritius",
+        "common": "Mauritius"
+      },
+      "ind": {
+        "official": "Republik Mauritius",
+        "common": "Mauritius"
+      }
+    }
+  },
+  "MV": {
+    "fifa": "MDV",
+    "car": {
+      "signs": ["MV"],
+      "side": "left"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [4.17, 73.51]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/MNAWGq9vEdbZ9vUV7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/536773"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of the Maldives",
+        "common": "Maldives"
+      },
+      "ind": {
+        "official": "Republik Maladewa",
+        "common": "Maladewa"
+      }
+    }
+  },
+  "MW": {
+    "fifa": "MWI",
+    "car": {
+      "signs": ["MW"],
+      "side": "left"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-13.97, 33.78]
+    },
+    "postalCode": {
+      "format": "######",
+      "regex": "^(\\d{6})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/mc6z83pW9m98X2Ef6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/195290"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Malawi",
+        "common": "Malawi"
+      },
+      "ind": {
+        "official": "Republik Malawi",
+        "common": "Malawi"
+      }
+    }
+  },
+  "MX": {
+    "fifa": "MEX",
+    "car": {
+      "signs": ["MEX"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [19.43, -99.13]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/s5g7imNPMDEePxzbA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/114686"
+    },
+    "translations": {
+      "cym": {
+        "official": "United Mexican States",
+        "common": "Mexico"
+      },
+      "ind": {
+        "official": "Negara Meksiko Serikat",
+        "common": "Meksiko"
+      }
+    }
+  },
+  "MY": {
+    "fifa": "MAS",
+    "car": {
+      "signs": ["MAL"],
+      "side": "left"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [3.17, 101.7]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/qrY1PNeUXGyXDcPy6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2108121"
+    },
+    "translations": {
+      "cym": {
+        "official": "Malaysia",
+        "common": "Malaysia"
+      },
+      "ind": {
+        "official": "Malaysia",
+        "common": "Malaysia"
+      }
+    }
+  },
+  "MZ": {
+    "fifa": "MOZ",
+    "car": {
+      "signs": ["MOC"],
+      "side": "left"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-25.95, 32.58]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/xCLcY9fzU6x4Pueu5",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/195273"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Mozambique",
+        "common": "Mozambique"
+      },
+      "ind": {
+        "official": "Republik Mozambik",
+        "common": "Mozambik"
+      }
+    }
+  },
+  "NA": {
+    "fifa": "NAM",
+    "car": {
+      "signs": ["NAM"],
+      "side": "left"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-22.57, 17.08]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/oR1i8BFEYX3EY83WA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/195266"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Namibia",
+        "common": "Namibia"
+      },
+      "ind": {
+        "official": "Republik Namibia",
+        "common": "Namibia"
+      }
+    }
+  },
+  "NC": {
+    "fifa": "NCL",
+    "car": {
+      "signs": ["F"],
+      "side": "right"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [-22.27, 166.45]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/cBhtCeMdob4U7FRU9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/3407643"
+    },
+    "translations": {
+      "cym": {
+        "official": "New Caledonia",
+        "common": "New Caledonia"
+      },
+      "ind": {
+        "official": "Kaledonia Baru",
+        "common": "Kaledonia Baru"
+      }
+    }
+  },
+  "NE": {
+    "fifa": "NIG",
+    "car": {
+      "signs": ["RN"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [13.52, 2.12]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/VKNU2TLsZcgxM49c8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192786"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Niger",
+        "common": "Niger"
+      },
+      "ind": {
+        "official": "Republik Niger",
+        "common": "Niger"
+      }
+    }
+  },
+  "NF": {
+    "fifa": "",
+    "car": {
+      "signs": ["AUS"],
+      "side": "left"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [-29.05, 167.97]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/pbvtm6XYd1iZbjky5",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2574988"
+    },
+    "translations": {
+      "cym": {
+        "official": "Territory of Norfolk Island",
+        "common": "Norfolk Island"
+      },
+      "ind": {
+        "official": "Wilayah Pulau Norfolk",
+        "common": "Pulau Norfolk"
+      }
+    }
+  },
+  "NG": {
+    "fifa": "NGA",
+    "car": {
+      "signs": ["WAN"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [9.08, 7.53]
+    },
+    "postalCode": {
+      "format": "######",
+      "regex": "^(\\d{6})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/LTn417qWwBPFszuV9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192787"
+    },
+    "translations": {
+      "cym": {
+        "official": "Federal Republic of Nigeria",
+        "common": "Nigeria"
+      },
+      "ind": {
+        "official": "Republik Federal Nigeria",
+        "common": "Nigeria"
+      }
+    }
+  },
+  "NI": {
+    "fifa": "NCA",
+    "car": {
+      "signs": ["NIC"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [12.13, -86.25]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/P77LaEVkKJKXneRC6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/287666"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Nicaragua",
+        "common": "Nicaragua"
+      },
+      "ind": {
+        "official": "Republik Nikaragua",
+        "common": "Nikaragua"
+      }
+    }
+  },
+  "NL": {
+    "fifa": "NED",
+    "car": {
+      "signs": ["NL"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [52.35, 4.92]
+    },
+    "postalCode": {
+      "format": "#### @@",
+      "regex": "^(\\d{4}\\s?[a-zA-Z]{2})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/Hv6zQswGhFxoVVBm6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/47796"
+    },
+    "translations": {
+      "cym": {
+        "official": "Kingdom of the Netherlands",
+        "common": "Netherlands"
+      },
+      "ind": {
+        "official": "Kerajaan Belanda",
+        "common": "Belanda"
+      }
+    }
+  },
+  "NO": {
+    "fifa": "NOR",
+    "car": {
+      "signs": ["N"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [59.92, 10.75]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/htWRrphA7vNgQNdSA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2978650"
+    },
+    "translations": {
+      "cym": {
+        "official": "Kingdom of Norway",
+        "common": "Norway"
+      },
+      "ind": {
+        "official": "Kerajaan Norwegia",
+        "common": "Norwegia"
+      }
+    }
+  },
+  "NP": {
+    "fifa": "NEP",
+    "car": {
+      "signs": ["NEP"],
+      "side": "left"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [27.72, 85.32]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/UMj2zpbQp7B5c3yT7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/184633"
+    },
+    "translations": {
+      "cym": {
+        "official": "Federal Democratic Republic of Nepal",
+        "common": "Nepal"
+      },
+      "ind": {
+        "official": "Nepal",
+        "common": "Nepal"
+      }
+    }
+  },
+  "NR": {
+    "fifa": "",
+    "car": {
+      "signs": ["NAU"],
+      "side": "left"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [-0.55, 166.92]
+    },
+    "postalCode": {
+      "format": "NRU68",
+      "regex": "^NRU68$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/kyAGw6XEJgjSMsTK7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/571804"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Nauru",
+        "common": "Nauru"
+      },
+      "ind": {
+        "official": "Republik Nauru",
+        "common": "Nauru"
+      }
+    }
+  },
+  "NU": {
+    "fifa": "",
+    "car": {
+      "signs": ["NZ"],
+      "side": "left"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [-19.02, -169.92]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/xFgdzs3E55Rk1y8P9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1558556"
+    },
+    "translations": {
+      "cym": {
+        "official": "Niue",
+        "common": "Niue"
+      },
+      "ind": {
+        "official": "Niue",
+        "common": "Niue"
+      }
+    }
+  },
+  "NZ": {
+    "fifa": "NZL",
+    "car": {
+      "signs": ["NZ"],
+      "side": "left"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [-41.3, 174.78]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/xXiDQo65dwdpw9iu8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/556706#map=5/-46.710/172.046"
+    },
+    "translations": {
+      "cym": {
+        "official": "New Zealand",
+        "common": "New Zealand"
+      },
+      "ind": {
+        "official": "Selandia Baru",
+        "common": "Selandia Baru"
+      }
+    }
+  },
+  "OM": {
+    "fifa": "OMA",
+    "car": {
+      "signs": ["OM"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [23.62, 58.58]
+    },
+    "postalCode": {
+      "format": "###",
+      "regex": "^(\\d{3})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/L2BoXoAwDDwWecnw5",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/305138"
+    },
+    "translations": {
+      "cym": {
+        "official": "Sultanate of Oman",
+        "common": "Oman"
+      },
+      "ind": {
+        "official": "Kesultanan Oman",
+        "common": "Oman"
+      }
+    }
+  },
+  "PA": {
+    "fifa": "PAN",
+    "car": {
+      "signs": ["PA"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [8.97, -79.53]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/sEN7sKqeawa5oPNLA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/287668"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Panama",
+        "common": "Panama"
+      },
+      "ind": {
+        "official": "Republik Panama",
+        "common": "Panama"
+      }
+    }
+  },
+  "PE": {
+    "fifa": "PER",
+    "car": {
+      "signs": ["PE"],
+      "side": "right"
+    },
+    "continents": ["South America"],
+    "capitalInfo": {
+      "latlng": [-12.05, -77.05]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/uDWEUaXNcZTng1fP6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/288247"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Peru",
+        "common": "Peru"
+      },
+      "ind": {
+        "official": "Republik Peru",
+        "common": "Peru"
+      }
+    }
+  },
+  "PF": {
+    "fifa": "",
+    "car": {
+      "signs": ["F"],
+      "side": "right"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [-17.53, -149.56]
+    },
+    "postalCode": {
+      "format": "987##",
+      "regex": "^((97|98)7\\d{2})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/xgg6BQTRyeQg4e1m6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/3412620"
+    },
+    "translations": {
+      "cym": {
+        "official": "French Polynesia",
+        "common": "French Polynesia"
+      },
+      "ind": {
+        "official": "Polinesia Prancis",
+        "common": "Polinesia Prancis"
+      }
+    }
+  },
+  "PG": {
+    "fifa": "PNG",
+    "car": {
+      "signs": ["PNG"],
+      "side": "left"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [-9.45, 147.18]
+    },
+    "postalCode": {
+      "format": "###",
+      "regex": "^(\\d{3})$"
+    },
+    "maps": {
+      "googleMaps": "https://www.google.com/maps/place/Papua+New+Guinea",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/307866"
+    },
+    "translations": {
+      "cym": {
+        "official": "Independent State of Papua New Guinea",
+        "common": "Papua New Guinea"
+      },
+      "ind": {
+        "official": "Papua Nugini",
+        "common": "Papua Nugini"
+      }
+    }
+  },
+  "PH": {
+    "fifa": "PHI",
+    "car": {
+      "signs": ["RP"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [14.6, 120.97]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/k8T2fb5VMUfsWFX6A",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/443174"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of the Philippines",
+        "common": "Philippines"
+      },
+      "ind": {
+        "official": "Republik Filipina",
+        "common": "Filipina"
+      }
+    }
+  },
+  "PK": {
+    "fifa": "PAK",
+    "car": {
+      "signs": ["PK"],
+      "side": "left"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [33.68, 73.05]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/5LYujdfR5yLUXoERA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/307573"
+    },
+    "translations": {
+      "cym": {
+        "official": "Islamic Republic of Pakistan",
+        "common": "Pakistan"
+      },
+      "ind": {
+        "official": "Republik Islam Pakistan",
+        "common": "Pakistan"
+      }
+    }
+  },
+  "PL": {
+    "fifa": "POL",
+    "car": {
+      "signs": ["PL"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [52.25, 21]
+    },
+    "postalCode": {
+      "format": "##-###",
+      "regex": "^\\d{2}-?\\d{3}$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/gY9Xw4Sf4415P4949",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/49715"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Poland",
+        "common": "Poland"
+      },
+      "ind": {
+        "official": "Republik Polandia",
+        "common": "Polandia"
+      }
+    }
+  },
+  "PM": {
+    "fifa": "",
+    "car": {
+      "signs": ["F"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [46.77, -56.18]
+    },
+    "postalCode": {
+      "format": "97500",
+      "regex": "^(97500)$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/bUM8Yc8pA8ghyhmt6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/3406826"
+    },
+    "translations": {
+      "cym": {
+        "official": "Saint Pierre and Miquelon",
+        "common": "Saint Pierre and Miquelon"
+      },
+      "ind": {
+        "official": "Wilayah Jajahan Saint Pierre dan Miquelon",
+        "common": "Saint Pierre dan Miquelon"
+      }
+    }
+  },
+  "PN": {
+    "fifa": "",
+    "car": {
+      "signs": ["GB"],
+      "side": "left"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [-25.07, -130.08]
+    },
+    "postalCode": {
+      "format": "PCRN 1ZZ",
+      "regex": "^PCRN\\s?1ZZ$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/XGJMnMAigXjXcxSa7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2185375"
+    },
+    "translations": {
+      "cym": {
+        "official": "Pitcairn Group of Islands",
+        "common": "Pitcairn Islands"
+      },
+      "ind": {
+        "official": "Kelompok Kepulauan Pitcairn",
+        "common": "Kepulauan Pitcairn"
+      }
+    }
+  },
+  "PR": {
+    "fifa": "PUR",
+    "car": {
+      "signs": ["USA"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [18.47, -66.12]
+    },
+    "postalCode": {
+      "format": "00###-####",
+      "regex": "^00[679]\\d{2}(?:-\\d{4})?$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/sygfDbtwn389wu8x5",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/4422604"
+    },
+    "translations": {
+      "cym": {
+        "official": "Commonwealth of Puerto Rico",
+        "common": "Puerto Rico"
+      },
+      "ind": {
+        "official": "Persemakmuran Puerto Riko",
+        "common": "Puerto Riko"
+      }
+    }
+  },
+  "PS": {
+    "fifa": "PLE",
+    "car": {
+      "signs": ["PS"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [31.9, 35.2]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/QvTbkRdmdWEoYAmt5",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1703814"
+    },
+    "translations": {
+      "cym": {
+        "official": "State of Palestine",
+        "common": "Palestine"
+      },
+      "ind": {
+        "official": "Negara Palestina",
+        "common": "Palestina"
+      }
+    }
+  },
+  "PT": {
+    "fifa": "POR",
+    "car": {
+      "signs": ["P"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [38.72, -9.13]
+    },
+    "postalCode": {
+      "format": "####-###",
+      "regex": "^\\d{4}-?\\d{3}$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/BaTBSyc4GWMmbAKB8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/295480"
+    },
+    "translations": {
+      "cym": {
+        "official": "Portuguese Republic",
+        "common": "Portugal"
+      },
+      "ind": {
+        "official": "Republik Portugal",
+        "common": "Portugal"
+      }
+    }
+  },
+  "PW": {
+    "fifa": "",
+    "car": {
+      "signs": ["PAL"],
+      "side": "right"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [7.5, 134.62]
+    },
+    "postalCode": {
+      "format": "96940",
+      "regex": "^(96940)$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/MVasQBbUkQP7qQDR9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/571805"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Palau",
+        "common": "Palau"
+      },
+      "ind": {
+        "official": "Republik Palau",
+        "common": "Palau"
+      }
+    }
+  },
+  "PY": {
+    "fifa": "PAR",
+    "car": {
+      "signs": ["PY"],
+      "side": "right"
+    },
+    "continents": ["South America"],
+    "capitalInfo": {
+      "latlng": [-25.28, -57.57]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/JtnqG73WJn1Gx6mz6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/287077"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Paraguay",
+        "common": "Paraguay"
+      },
+      "ind": {
+        "official": "Republik Paraguai",
+        "common": "Paraguai"
+      }
+    }
+  },
+  "QA": {
+    "fifa": "QAT",
+    "car": {
+      "signs": ["Q"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [25.28, 51.53]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/ZV76Y49z7LLUZ2KQ6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/305095"
+    },
+    "translations": {
+      "cym": {
+        "official": "State of Qatar",
+        "common": "Qatar"
+      },
+      "ind": {
+        "official": "Negara Qatar",
+        "common": "Qatar"
+      }
+    }
+  },
+  "RE": {
+    "fifa": "",
+    "car": {
+      "signs": ["F"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-20.88, 55.45]
+    },
+    "postalCode": {
+      "format": "974##",
+      "regex": "^((97|98)(4|7|8)\\d{2})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/wWpBrXsp8UHVbah29",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1785276"
+    },
+    "translations": {
+      "cym": {
+        "official": "Réunion Island",
+        "common": "Réunion"
+      },
+      "ind": {
+        "official": "Réunion",
+        "common": "Réunion"
+      }
+    }
+  },
+  "RO": {
+    "fifa": "ROU",
+    "car": {
+      "signs": ["RO"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [44.43, 26.1]
+    },
+    "postalCode": {
+      "format": "######",
+      "regex": "^(\\d{6})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/845hAgCf1mDkN3vr7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/90689"
+    },
+    "translations": {
+      "cym": {
+        "official": "Romania",
+        "common": "Romania"
+      },
+      "ind": {
+        "official": "Rumania",
+        "common": "Rumania"
+      }
+    }
+  },
+  "RS": {
+    "fifa": "SRB",
+    "car": {
+      "signs": ["SRB"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [44.83, 20.5]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/2Aqof7aV2Naq8YEK8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1741311"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Serbia",
+        "common": "Serbia"
+      },
+      "ind": {
+        "official": "Republik Serbia",
+        "common": "Serbia"
+      }
+    }
+  },
+  "RU": {
+    "fifa": "RUS",
+    "car": {
+      "signs": ["RUS"],
+      "side": "right"
+    },
+    "continents": ["Europe", "Asia"],
+    "capitalInfo": {
+      "latlng": [55.75, 37.6]
+    },
+    "postalCode": {
+      "format": "######",
+      "regex": "^(\\d{6})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/4F4PpDhGJgVvLby57",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/60189#map=3/65.15/105.29"
+    },
+    "translations": {
+      "cym": {
+        "official": "Russian Federation",
+        "common": "Russia"
+      },
+      "ind": {
+        "official": "Federasi Rusia",
+        "common": "Rusia"
+      }
+    }
+  },
+  "RW": {
+    "fifa": "RWA",
+    "car": {
+      "signs": ["RWA"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-1.95, 30.05]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/j5xb5r7CLqjYbyP86",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/171496"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Rwanda",
+        "common": "Rwanda"
+      },
+      "ind": {
+        "official": "Republik Ruwanda",
+        "common": "Ruwanda"
+      }
+    }
+  },
+  "SA": {
+    "fifa": "KSA",
+    "car": {
+      "signs": ["KSA"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [24.65, 46.7]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/5PSjvdJ1AyaLFRrG9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/307584"
+    },
+    "translations": {
+      "cym": {
+        "official": "Kingdom of Saudi Arabia",
+        "common": "Saudi Arabia"
+      },
+      "ind": {
+        "official": "Kerajaan Arab Saudi",
+        "common": "Arab Saudi"
+      }
+    }
+  },
+  "SB": {
+    "fifa": "SOL",
+    "car": {
+      "signs": ["SOL"],
+      "side": "left"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [-9.43, 159.95]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/JbPkx86Ywjv8C1n8A",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1857436"
+    },
+    "translations": {
+      "cym": {
+        "official": "Solomon Islands",
+        "common": "Solomon Islands"
+      },
+      "ind": {
+        "official": "Kepulauan Solomon",
+        "common": "Kepulauan Solomon"
+      }
+    }
+  },
+  "SC": {
+    "fifa": "SEY",
+    "car": {
+      "signs": ["SY"],
+      "side": "left"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-4.62, 55.45]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/aqCcy2TKh5TV5MAX8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/536765"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Seychelles",
+        "common": "Seychelles"
+      },
+      "ind": {
+        "official": "Republik Seisel",
+        "common": "Seisel"
+      }
+    }
+  },
+  "SD": {
+    "fifa": "SDN",
+    "car": {
+      "signs": ["SUD"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [15.6, 32.53]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/bNW7YUJCaqR8zcXn7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192789"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of the Sudan",
+        "common": "Sudan"
+      },
+      "ind": {
+        "official": "Republik Sudan",
+        "common": "Sudan"
+      }
+    },
+    "corrections": {
+      "currencies": {
+        "SDG": {
+          "symbol": "ج.س"
+        }
+      }
+    }
+  },
+  "SE": {
+    "fifa": "SWE",
+    "car": {
+      "signs": ["S"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [59.33, 18.05]
+    },
+    "postalCode": {
+      "format": "### ##",
+      "regex": "^(?:SE-?)?\\d{3}\\s?\\d{2}$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/iqygE491ADVgnBW39",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/52822"
+    },
+    "translations": {
+      "cym": {
+        "official": "Kingdom of Sweden",
+        "common": "Sweden"
+      },
+      "ind": {
+        "official": "Kerajaan Swedia",
+        "common": "Swedia"
+      }
+    }
+  },
+  "SG": {
+    "fifa": "SGP",
+    "car": {
+      "signs": ["SGP"],
+      "side": "left"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [1.28, 103.85]
+    },
+    "postalCode": {
+      "format": "######",
+      "regex": "^(\\d{6})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/QbQt9Y9b5KFzsahV6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/536780"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Singapore",
+        "common": "Singapore"
+      },
+      "ind": {
+        "official": "Republik Singapura",
+        "common": "Singapura"
+      }
+    }
+  },
+  "SH": {
+    "fifa": "",
+    "car": {
+      "signs": ["GB"],
+      "side": "left"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-15.93, -5.72]
+    },
+    "postalCode": {
+      "format": "STHL 1ZZ|ASCN 1ZZ|TDCU 1ZZ",
+      "regex": "^((?:STHL|ASCN|TDCU) ?1ZZ)$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/iv4VxnPzHkjLCJuc6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1964272"
+    },
+    "translations": {
+      "cym": {
+        "official": "Saint Helena, Ascension and Tristan da Cunha",
+        "common": "Saint Helena, Ascension and Tristan da Cunha"
+      },
+      "ind": {
+        "official": "Saint Helena, Ascension dan Tristan da Cunha",
+        "common": "Saint Helena, Ascension dan Tristan da Cunha"
+      }
+    }
+  },
+  "SI": {
+    "fifa": "SVN",
+    "car": {
+      "signs": ["SLO"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [46.05, 14.52]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(?:SI)?(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/7zgFmswcCJh5L5D49",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/218657"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Slovenia",
+        "common": "Slovenia"
+      },
+      "ind": {
+        "official": "Republik Slowenia",
+        "common": "Slowenia"
+      }
+    }
+  },
+  "SJ": {
+    "fifa": "",
+    "car": {
+      "signs": ["N"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [78.22, 15.63]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/L2wyyn3cQ16PzQ5J8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/3245620"
+    },
+    "translations": {
+      "cym": {
+        "official": "Svalbard og Jan Mayen",
+        "common": "Svalbard and Jan Mayen"
+      },
+      "ind": {
+        "official": "Svalbard dan Jan Mayen",
+        "common": "Svalbard dan Jan Mayen"
+      }
+    },
+    "corrections": {
+      "area": 61399
+    }
+  },
+  "SK": {
+    "fifa": "SVK",
+    "car": {
+      "signs": ["SK"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [48.15, 17.12]
+    },
+    "postalCode": {
+      "format": "### ##",
+      "regex": "^\\d{3}\\s?\\d{2}$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/uNSH2wW4bLoZVYJj7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/14296"
+    },
+    "translations": {
+      "cym": {
+        "official": "Slovak Republic",
+        "common": "Slovakia"
+      },
+      "ind": {
+        "official": "Republik Slowakia",
+        "common": "Slowakia"
+      }
+    }
+  },
+  "SL": {
+    "fifa": "SLE",
+    "car": {
+      "signs": ["WAL"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [8.48, -13.23]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/jhacar85oq9QaeKB7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192777"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Sierra Leone",
+        "common": "Sierra Leone"
+      },
+      "ind": {
+        "official": "Republik Siera Leoni",
+        "common": "Siera Leoni"
+      }
+    }
+  },
+  "SM": {
+    "fifa": "SMR",
+    "car": {
+      "signs": ["RSM"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [43.94, 12.45]
+    },
+    "postalCode": {
+      "format": "4789#",
+      "regex": "^(4789\\d)$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/rxCVJjm8dVY93RPY8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/54624"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of San Marino",
+        "common": "San Marino"
+      },
+      "ind": {
+        "official": "Republik San Marino",
+        "common": "San Marino"
+      }
+    }
+  },
+  "SN": {
+    "fifa": "SEN",
+    "car": {
+      "signs": ["SN"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [14.73, -17.63]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/o5f1uD5nyihCL3HCA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192775"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Senegal",
+        "common": "Senegal"
+      },
+      "ind": {
+        "official": "Republik Senegal",
+        "common": "Senegal"
+      }
+    }
+  },
+  "SO": {
+    "fifa": "SOM",
+    "car": {
+      "signs": ["SO"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [2.07, 45.33]
+    },
+    "postalCode": {
+      "format": "@@  #####",
+      "regex": "^([A-Z]{2} {0,2}\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/8of8q7D1a8p7R6Fc9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192799"
+    },
+    "translations": {
+      "cym": {
+        "official": "Federal Republic of Somalia",
+        "common": "Somalia"
+      },
+      "ind": {
+        "official": "Republik Federal Somalia",
+        "common": "Somalia"
+      }
+    }
+  },
+  "SR": {
+    "fifa": "SUR",
+    "car": {
+      "signs": ["SME"],
+      "side": "left"
+    },
+    "continents": ["South America"],
+    "capitalInfo": {
+      "latlng": [5.83, -55.17]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/iy7TuQLSi4qgoBoG7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/287082"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Suriname",
+        "common": "Suriname"
+      },
+      "ind": {
+        "official": "Republik Suriname",
+        "common": "Suriname"
+      }
+    }
+  },
+  "SS": {
+    "fifa": "SSD",
+    "car": {
+      "signs": [""],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [4.85, 31.62]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/Zm1AYCXb9HSNF1P27",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1656678"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of South Sudan",
+        "common": "South Sudan"
+      },
+      "ind": {
+        "official": "Republik Sudan Selatan",
+        "common": "Sudan Selatan"
+      }
+    },
+    "corrections": {
+      "cioc": "SSD"
+    }
+  },
+  "ST": {
+    "fifa": "STP",
+    "car": {
+      "signs": ["STP"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [0.34, 6.73]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/9EUppm13RtPX9oF46",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/535880"
+    },
+    "translations": {
+      "cym": {
+        "official": "Democratic Republic of São Tomé and Príncipe",
+        "common": "São Tomé and Príncipe"
+      },
+      "ind": {
+        "official": "Republik Demokratik Santo Tomas dan Prinsipe",
+        "common": "Santo Tomas dan Prinsipe"
+      }
+    }
+  },
+  "SV": {
+    "fifa": "SLV",
+    "car": {
+      "signs": ["ES"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [13.7, -89.2]
+    },
+    "postalCode": {
+      "format": "CP ####",
+      "regex": "^(?:CP ?)?(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/cZnCEi5sEMQtKKcB7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1520612"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth El Salfador",
+        "common": "El Salfador"
+      },
+      "ind": {
+        "official": "Republik El Salvador",
+        "common": "El Salvador"
+      }
+    }
+  },
+  "SX": {
+    "fifa": "",
+    "car": {
+      "signs": ["SX"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [18.02, -63.03]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/DjvcESy1a1oGEZuNA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1231790"
+    },
+    "translations": {
+      "cym": {
+        "official": "Sint Maarten",
+        "common": "Sint Maarten"
+      },
+      "ind": {
+        "official": "Sint Maarten",
+        "common": "Sint Maarten"
+      }
+    }
+  },
+  "SY": {
+    "fifa": "SYR",
+    "car": {
+      "signs": ["SYR"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [33.5, 36.3]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/Xe3VnFbwdb4nv2SM9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/184840"
+    },
+    "translations": {
+      "cym": {
+        "official": "Syrian Arab Republic",
+        "common": "Syria"
+      },
+      "ind": {
+        "official": "Republik Arab Suriah",
+        "common": "Suriah"
+      }
+    }
+  },
+  "SZ": {
+    "fifa": "SWZ",
+    "car": {
+      "signs": ["SD"],
+      "side": "left"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-26.45, 31.2]
+    },
+    "postalCode": {
+      "format": "@###",
+      "regex": "^([A-Z]\\d{3})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/cUY79eqQihFSE8hV6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/88210"
+    },
+    "translations": {
+      "cym": {
+        "official": "Kingdom of Eswatini",
+        "common": "Eswatini"
+      },
+      "ind": {
+        "official": "Kerajaan Eswatini",
+        "common": "Eswatini"
+      }
+    }
+  },
+  "TC": {
+    "fifa": "TCA",
+    "car": {
+      "signs": ["GB"],
+      "side": "left"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [21.46, -71.14]
+    },
+    "postalCode": {
+      "format": "TKCA 1ZZ",
+      "regex": "^(TKCA 1ZZ)$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/R8VUDQfwZiFtvmyn8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/547479"
+    },
+    "translations": {
+      "cym": {
+        "official": "Turks and Caicos Islands",
+        "common": "Turks and Caicos Islands"
+      },
+      "ind": {
+        "official": "Kepulauan Turks dan Caicos",
+        "common": "Kepulauan Turks dan Caicos"
+      }
+    }
+  },
+  "TD": {
+    "fifa": "CHA",
+    "car": {
+      "signs": ["TCH", "TD"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [12.1, 15.03]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/ziUdAZ8skuNfx5Hx7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2361304"
+    },
+    "translations": {
+      "cym": {
+        "official": "Gweriniaeth Tsiad",
+        "common": "Tsiad"
+      },
+      "ind": {
+        "official": "Republik Cad",
+        "common": "Cad"
+      }
+    },
+    "corrections": {
+      "translations": {
+        "tur": {
+          "official": "Çad Cumhuriyeti",
+          "common": "Çad"
+        }
+      }
+    }
+  },
+  "TF": {
+    "fifa": "",
+    "car": {
+      "signs": [""],
+      "side": "right"
+    },
+    "continents": ["Antarctica"],
+    "capitalInfo": {
+      "latlng": [-49.35, 70.22]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/6ua6CX1m4w1xF2Em7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2186658"
+    },
+    "translations": {
+      "cym": {
+        "official": "Territory of the French Southern and Antarctic Lands",
+        "common": "French Southern and Antarctic Lands"
+      },
+      "ind": {
+        "official": "Daratan Selatan dan Antarktika Prancis",
+        "common": "Daratan Selatan dan Antarktika Prancis"
+      }
+    }
+  },
+  "TG": {
+    "fifa": "TOG",
+    "car": {
+      "signs": ["TG"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [6.14, 1.21]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/jzAa9feXuXPrKVb89",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192782"
+    },
+    "translations": {
+      "cym": {
+        "official": "Togolese Republic",
+        "common": "Togo"
+      },
+      "ind": {
+        "official": "Republik Togo",
+        "common": "Togo"
+      }
+    }
+  },
+  "TH": {
+    "fifa": "THA",
+    "car": {
+      "signs": ["T"],
+      "side": "left"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [13.75, 100.52]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/qeU6uqsfW4nCCwzw9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2067731"
+    },
+    "translations": {
+      "cym": {
+        "official": "Kingdom of Thailand",
+        "common": "Thailand"
+      },
+      "ind": {
+        "official": "Kerajaan Tailan",
+        "common": "Tailan"
+      }
+    }
+  },
+  "TJ": {
+    "fifa": "TJK",
+    "car": {
+      "signs": ["TJ"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [38.55, 68.77]
+    },
+    "postalCode": {
+      "format": "######",
+      "regex": "^(\\d{6})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/8rQgW88jEXijhVb58",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/214626"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Tajikistan",
+        "common": "Tajikistan"
+      },
+      "ind": {
+        "official": "Republik Tajikistan",
+        "common": "Tajikistan"
+      }
+    }
+  },
+  "TK": {
+    "fifa": "",
+    "car": {
+      "signs": [""],
+      "side": "left"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [-9.38, -171.22]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/Ap5qN8qien6pT9UN6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2186600"
+    },
+    "translations": {
+      "cym": {
+        "official": "Tokelau",
+        "common": "Tokelau"
+      },
+      "ind": {
+        "official": "Tokelau",
+        "common": "Tokelau"
+      }
+    }
+  },
+  "TL": {
+    "fifa": "TLS",
+    "car": {
+      "signs": ["TL"],
+      "side": "left"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [-8.58, 125.6]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/sFqBC9zjgUXPR1iTA",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/305142"
+    },
+    "translations": {
+      "cym": {
+        "official": "Democratic Republic of Timor-Leste",
+        "common": "Timor-Leste"
+      },
+      "ind": {
+        "official": "Republik Demokratik Timor Leste",
+        "common": "Timor Leste"
+      }
+    }
+  },
+  "TM": {
+    "fifa": "TKM",
+    "car": {
+      "signs": ["TM"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [37.95, 58.38]
+    },
+    "postalCode": {
+      "format": "######",
+      "regex": "^(\\d{6})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/cgfUcaQHSWKuqeKk9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/223026"
+    },
+    "translations": {
+      "cym": {
+        "official": "Turkmenistan",
+        "common": "Turkmenistan"
+      },
+      "ind": {
+        "official": "Turmenistan",
+        "common": "Turmenistan"
+      }
+    }
+  },
+  "TN": {
+    "fifa": "TUN",
+    "car": {
+      "signs": ["TN"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [36.8, 10.18]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/KgUmpZdUuNRaougs8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192757"
+    },
+    "translations": {
+      "cym": {
+        "official": "Tunisian Republic",
+        "common": "Tunisia"
+      },
+      "ind": {
+        "official": "Republik Tunisia",
+        "common": "Tunisia"
+      }
+    }
+  },
+  "TO": {
+    "fifa": "TGA",
+    "car": {
+      "signs": ["TO"],
+      "side": "left"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [-21.13, -175.2]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/p5YALBY2QdEzswRo7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2186665"
+    },
+    "translations": {
+      "cym": {
+        "official": "Kingdom of Tonga",
+        "common": "Tonga"
+      },
+      "ind": {
+        "official": "Kerajaan Tonga",
+        "common": "Tonga"
+      }
+    }
+  },
+  "TR": {
+    "fifa": "TUR",
+    "car": {
+      "signs": ["TR"],
+      "side": "right"
+    },
+    "continents": ["Europe", "Asia"],
+    "capitalInfo": {
+      "latlng": [39.93, 32.87]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/dXFFraiUDfcB6Quk6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/174737"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Turkey",
+        "common": "Turkey"
+      },
+      "ind": {
+        "official": "Republik Turki",
+        "common": "Turki"
+      }
+    }
+  },
+  "TT": {
+    "fifa": "TRI",
+    "car": {
+      "signs": ["TT"],
+      "side": "left"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [10.65, -61.52]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/NrRfDEWoG8FGZqWY7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/555717"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Trinidad and Tobago",
+        "common": "Trinidad and Tobago"
+      },
+      "ind": {
+        "official": "Republik Trinidad dan Tobago",
+        "common": "Trinidad dan Tobago"
+      }
+    }
+  },
+  "TV": {
+    "fifa": "",
+    "car": {
+      "signs": ["TUV"],
+      "side": "left"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [-8.52, 179.22]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/LbuUxtkgm1dfN1Pn6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2177266"
+    },
+    "translations": {
+      "cym": {
+        "official": "Tuvalu",
+        "common": "Tuvalu"
+      },
+      "ind": {
+        "official": "Tuvalu",
+        "common": "Tuvalu"
+      }
+    }
+  },
+  "TW": {
+    "fifa": "TPE",
+    "car": {
+      "signs": ["RC"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [25.03, 121.52]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/HgMKFQjNadF3Wa6B6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/449220"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of China (Taiwan)",
+        "common": "Taiwan"
+      },
+      "ind": {
+        "official": "Republik Tiongkok",
+        "common": "Taiwan"
+      }
+    },
+    "corrections": {
+      "translations": {
+        "tur": {
+          "official": "Çin Cumhuriyeti (Tayvan)"
+        }
+      }
+    }
+  },
+  "TZ": {
+    "fifa": "TAN",
+    "car": {
+      "signs": ["EAT"],
+      "side": "left"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-6.16, 35.75]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/NWYMqZYXte4zGZ2Q8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/195270"
+    },
+    "translations": {
+      "cym": {
+        "official": "United Republic of Tanzania",
+        "common": "Tanzania"
+      },
+      "ind": {
+        "official": "Republik Kesatuan Tanzania",
+        "common": "Tanzania"
+      }
+    }
+  },
+  "UA": {
+    "fifa": "UKR",
+    "car": {
+      "signs": ["UA"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [50.43, 30.52]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/DvgJMiPJ7aozKFZv7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/60199"
+    },
+    "translations": {
+      "cym": {
+        "official": "Ukraine",
+        "common": "Ukraine"
+      },
+      "ind": {
+        "official": "Ukraina",
+        "common": "Ukraina"
+      }
+    }
+  },
+  "UG": {
+    "fifa": "UGA",
+    "car": {
+      "signs": ["EAU"],
+      "side": "left"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [0.32, 32.55]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/Y7812hFiGa8LD9N68",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/192796"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Uganda",
+        "common": "Uganda"
+      },
+      "ind": {
+        "official": "Republik Uganda",
+        "common": "Uganda"
+      }
+    }
+  },
+  "UM": {
+    "fifa": "",
+    "car": {
+      "signs": [""],
+      "side": "right"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": []
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/hZKnrzgeK69dDyPF8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2185386"
+    },
+    "translations": {
+      "cym": {
+        "official": "United States Minor Outlying Islands",
+        "common": "United States Minor Outlying Islands"
+      },
+      "ind": {
+        "official": "Kepulauan Terluar Kecil Amerika Serikat",
+        "common": "Kepulauan Terluar Kecil Amerika Serikat"
+      }
+    }
+  },
+  "US": {
+    "fifa": "USA",
+    "car": {
+      "signs": ["USA"],
+      "side": "right"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [38.89, -77.05]
+    },
+    "postalCode": {
+      "format": "#####-####",
+      "regex": "^\\d{5}(-\\d{4})?$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/e8M246zY4BSjkjAv6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/148838#map=2/20.6/-85.8"
+    },
+    "translations": {
+      "cym": {
+        "official": "United States of America",
+        "common": "United States"
+      },
+      "ind": {
+        "official": "Amerika Serikat",
+        "common": "Amerika Serikat"
+      }
+    }
+  },
+  "UY": {
+    "fifa": "URU",
+    "car": {
+      "signs": ["ROU"],
+      "side": "right"
+    },
+    "continents": ["South America"],
+    "capitalInfo": {
+      "latlng": [-34.85, -56.17]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/tiQ9Baekb1jQtDSD9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/287072"
+    },
+    "translations": {
+      "cym": {
+        "official": "Oriental Republic of Uruguay",
+        "common": "Uruguay"
+      },
+      "ind": {
+        "official": "Republik Oriental Uruguai",
+        "common": "Uruguai"
+      }
+    }
+  },
+  "UZ": {
+    "fifa": "UZB",
+    "car": {
+      "signs": ["UZ"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [41.32, 69.25]
+    },
+    "postalCode": {
+      "format": "######",
+      "regex": "^(\\d{6})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/AJpo6MjMx23qSWCz8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/196240"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Uzbekistan",
+        "common": "Uzbekistan"
+      },
+      "ind": {
+        "official": "Republik Uzbekistan",
+        "common": "Uzbekistan"
+      }
+    },
+    "corrections": {
+      "translations": {
+        "tur": {
+          "official": "Özbekistan Cumhuriyeti",
+          "common": "Özbekistan"
+        }
+      }
+    }
+  },
+  "VA": {
+    "fifa": "",
+    "car": {
+      "signs": ["V"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [41.9, 12.45]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/DTKvw5Bd1QZaDZmE8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/36989"
+    },
+    "translations": {
+      "cym": {
+        "official": "Vatican City State",
+        "common": "Vatican City"
+      },
+      "ind": {
+        "official": "Kota Suci Vatikan",
+        "common": "Vatikan"
+      }
+    },
+    "corrections": {
+      "unMember": false,
+      "translations": {
+        "tur": {
+          "official": "Vatikan Şehir Devleti"
+        }
+      }
+    }
+  },
+  "VC": {
+    "fifa": "VIN",
+    "car": {
+      "signs": ["WV"],
+      "side": "left"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [13.13, -61.22]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/wMbnMqjG37FMnrwf7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/550725"
+    },
+    "translations": {
+      "cym": {
+        "official": "Saint Vincent and the Grenadines",
+        "common": "Saint Vincent and the Grenadines"
+      },
+      "ind": {
+        "official": "Santo Vinsen dan Grenadin",
+        "common": "Santo Vinsen dan Grenadin"
+      }
+    }
+  },
+  "VE": {
+    "fifa": "VEN",
+    "car": {
+      "signs": ["YV"],
+      "side": "right"
+    },
+    "continents": ["South America"],
+    "capitalInfo": {
+      "latlng": [10.48, -66.87]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/KLCwDN8sec7z2kse9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/272644"
+    },
+    "translations": {
+      "cym": {
+        "official": "Bolivarian Republic of Venezuela",
+        "common": "Venezuela"
+      },
+      "ind": {
+        "official": "Republik Bolivar Venezuela",
+        "common": "Venezuela"
+      }
+    }
+  },
+  "VG": {
+    "fifa": "VGB",
+    "car": {
+      "signs": ["BVI"],
+      "side": "left"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [18.42, -64.62]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/49C9cSesNVAR9DQk8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/285454"
+    },
+    "translations": {
+      "cym": {
+        "official": "Virgin Islands",
+        "common": "British Virgin Islands"
+      },
+      "ind": {
+        "official": "Kepulauan Virgin Britania Raya",
+        "common": "Kepulauan Virgin Britania Raya"
+      }
+    }
+  },
+  "VI": {
+    "fifa": "VIR",
+    "car": {
+      "signs": ["USA"],
+      "side": "left"
+    },
+    "continents": ["North America"],
+    "capitalInfo": {
+      "latlng": [18.35, -64.93]
+    },
+    "postalCode": {
+      "format": "008##-####",
+      "regex": "^008\\d{2}(?:-\\d{4})?$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/mBfreywj8dor6q4m9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/286898"
+    },
+    "translations": {
+      "cym": {
+        "official": "Virgin Islands of the United States",
+        "common": "United States Virgin Islands"
+      },
+      "ind": {
+        "official": "Kepulauan Virgin Amerika Serikat",
+        "common": "Kepulauan Virgin Amerika Serikat"
+      }
+    }
+  },
+  "VN": {
+    "fifa": "VIE",
+    "car": {
+      "signs": ["VN"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [21.03, 105.85]
+    },
+    "postalCode": {
+      "format": "######",
+      "regex": "^(\\d{6})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/PCpVt9WzdJ9A9nEZ9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/49915"
+    },
+    "translations": {
+      "cym": {
+        "official": "Socialist Republic of Vietnam",
+        "common": "Vietnam"
+      },
+      "ind": {
+        "official": "Republik Sosialis Vietnam",
+        "common": "Vietnam"
+      }
+    }
+  },
+  "VU": {
+    "fifa": "VAN",
+    "car": {
+      "signs": ["VU"],
+      "side": "right"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [-17.73, 168.32]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/hwAjehcT7VfvP5zJ8",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2177246"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Vanuatu",
+        "common": "Vanuatu"
+      },
+      "ind": {
+        "official": "Republik Vanuatu",
+        "common": "Vanuatu"
+      }
+    }
+  },
+  "WF": {
+    "fifa": "",
+    "car": {
+      "signs": ["F"],
+      "side": "right"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [-13.28, -176.17]
+    },
+    "postalCode": {
+      "format": "986##",
+      "regex": "^(986\\d{2})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/CzVqK74QYtbHv65r5",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/3412448"
+    },
+    "translations": {
+      "cym": {
+        "official": "Territory of the Wallis and Futuna Islands",
+        "common": "Wallis and Futuna"
+      },
+      "ind": {
+        "official": "Wilayah Kepulauan Wallis dan Futuna",
+        "common": "Wallis dan Futuna"
+      }
+    }
+  },
+  "WS": {
+    "fifa": "SAM",
+    "car": {
+      "signs": ["WS"],
+      "side": "left"
+    },
+    "continents": ["Oceania"],
+    "capitalInfo": {
+      "latlng": [-13.82, -171.77]
+    },
+    "postalCode": {
+      "format": "WS####",
+      "regex": "^(?:WS)?\\d{4}$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/CFC9fEFP9cfkYUBF9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1872673"
+    },
+    "translations": {
+      "cym": {
+        "official": "Independent State of Samoa",
+        "common": "Samoa"
+      },
+      "ind": {
+        "official": "Negara Independen Samoa",
+        "common": "Samoa"
+      }
+    }
+  },
+  "XK": {
+    "fifa": "KOS",
+    "car": {
+      "signs": ["RKS"],
+      "side": "right"
+    },
+    "continents": ["Europe"],
+    "capitalInfo": {
+      "latlng": [42.67, 21.17]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/CSC4Yc8SWPgburuD9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/2088990"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Kosovo",
+        "common": "Kosovo"
+      },
+      "ind": {
+        "official": "Republik Kosovo",
+        "common": "Kosovo"
+      }
+    },
+    "timezones": ["UTC+01:00"]
+  },
+  "YE": {
+    "fifa": "YEM",
+    "car": {
+      "signs": ["YAR"],
+      "side": "right"
+    },
+    "continents": ["Asia"],
+    "capitalInfo": {
+      "latlng": [15.37, 44.19]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/WCmE76HKcLideQQw7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/305092"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Yemen",
+        "common": "Yemen"
+      },
+      "ind": {
+        "official": "Republik Yaman",
+        "common": "Yaman"
+      }
+    }
+  },
+  "YT": {
+    "fifa": "",
+    "car": {
+      "signs": ["F"],
+      "side": "right"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-12.78, 45.22]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/1e7MXmfBwQv3TQGF7",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/1259885"
+    },
+    "translations": {
+      "cym": {
+        "official": "Department of Mayotte",
+        "common": "Mayotte"
+      },
+      "ind": {
+        "official": "Region Mayotte",
+        "common": "Mayotte"
+      }
+    }
+  },
+  "ZA": {
+    "fifa": "RSA",
+    "car": {
+      "signs": ["ZA"],
+      "side": "left"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-25.7, 28.22]
+    },
+    "postalCode": {
+      "format": "####",
+      "regex": "^(\\d{4})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/CLCZ1R8Uz1KpYhRv6",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/87565"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of South Africa",
+        "common": "South Africa"
+      },
+      "ind": {
+        "official": "Republik Afrika Selatan",
+        "common": "Afrika Selatan"
+      }
+    }
+  },
+  "ZM": {
+    "fifa": "ZAM",
+    "car": {
+      "signs": ["Z"],
+      "side": "left"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-15.42, 28.28]
+    },
+    "postalCode": {
+      "format": "#####",
+      "regex": "^(\\d{5})$"
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/mweBcqvW8TppZW6q9",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/195271"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Zambia",
+        "common": "Zambia"
+      },
+      "ind": {
+        "official": "Republik Zambia",
+        "common": "Zambia"
+      }
+    }
+  },
+  "ZW": {
+    "fifa": "ZIM",
+    "car": {
+      "signs": ["ZW"],
+      "side": "left"
+    },
+    "continents": ["Africa"],
+    "capitalInfo": {
+      "latlng": [-17.82, 31.03]
+    },
+    "postalCode": {
+      "format": null,
+      "regex": null
+    },
+    "maps": {
+      "googleMaps": "https://goo.gl/maps/M26BqdwQctqxXS65A",
+      "openStreetMaps": "https://www.openstreetmap.org/relation/195272"
+    },
+    "translations": {
+      "cym": {
+        "official": "Republic of Zimbabwe",
+        "common": "Zimbabwe"
+      },
+      "ind": {
+        "official": "Republik Zimbabwe",
+        "common": "Zimbabwe"
+      }
+    }
+  }
+}

@@ -22,7 +22,7 @@ env:
 
 jobs:
   build:
-    # The library targets netstandard2.1; tests target .NET 11.
+    # The library targets netstandard2.1; tests and the data generator target .NET 11.
     name: Build and test
     runs-on: ubuntu-latest
     permissions:

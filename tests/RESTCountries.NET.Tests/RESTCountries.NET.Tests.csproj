@@ -23,6 +23,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\src\RESTCountries.NET\RESTCountries.NET.csproj" />
+    <ProjectReference Include="..\..\tools\RESTCountries.NET.DataGenerator\RESTCountries.NET.DataGenerator.csproj" />
   </ItemGroup>
 
 </Project>
